@@ -13,7 +13,7 @@ Community contributions are welcome! If you would like to contribute to HubWikiP
 ===Support===
 If you encounter any issues or have any questions about HubWikiPageCreator, please contact Lenni#4423 on Discord or [https://www.reddit.com/user/Lenni009 u/Lenni009] on Reddit. for more information.
 
-==Code Documentation==
+===Code Documentation===
 * [[General Concepts]]
 * [[Pages]]
 * [[Functions]]
