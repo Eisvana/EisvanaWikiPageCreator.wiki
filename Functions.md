@@ -42,7 +42,7 @@ Functions are in the format &#39;functionName(params)&#39; and can be assigned t
 ## Functions
 
 <dl>
-<dt><a href="#addHuburbs">addHuburbs(object)</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#addHuburbs">addHuburbs(object)</a> ⇒ <code>void</code></dt>
 <dd><p>Adds Galactic Hub huburb regions to an object.
 GHub has additional ship and MT hunting grounds</p>
 </dd>
@@ -58,32 +58,32 @@ GHub has additional ship and MT hunting grounds</p>
 <dt><a href="#assignElementFunctions">assignElementFunctions(object)</a></dt>
 <dd><p>Assigns element functions to input elements on the page.</p>
 </dd>
-<dt><a href="#getInputData">getInputData()</a> ÔçÆ <code>Object</code></dt>
+<dt><a href="#getInputData">getInputData()</a> ⇒ <code>Object</code></dt>
 <dd><p>Returns an object containing references to input elements on the page.</p>
 </dd>
 <dt><a href="#startUp">startUp()</a></dt>
 <dd><p>Runs various startup functions when the page loads.</p>
 </dd>
-<dt><a href="#versionDropdown">versionDropdown()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#versionDropdown">versionDropdown()</a> ⇒ <code>void</code></dt>
 <dd><p>Creates a version dropdown menu in the app UI with custom text labels for certain options.</p>
 </dd>
-<dt><a href="#setDropdownOptions">setDropdownOptions(element, values, [texts])</a> ÔçÆ <code>undefined</code></dt>
+<dt><a href="#setDropdownOptions">setDropdownOptions(element, values, [texts])</a> ⇒ <code>undefined</code></dt>
 <dd><p>Sets the options in a dropdown element based on an array
 of values and corresponding text.</p>
 </dd>
 <dt><a href="#assignFunction">assignFunction(element, functionName, [listener], [invert])</a></dt>
 <dd><p>Assigns a function to an HTML element&#39;s event listener.</p>
 </dd>
-<dt><a href="#autoShow">autoShow()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#autoShow">autoShow()</a> ⇒ <code>void</code></dt>
 <dd><p>Automatically sets up input fields, checkboxes, stores, and datalists with appropriate functions.</p>
 </dd>
-<dt><a href="#showAll">showAll()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#showAll">showAll()</a> ⇒ <code>void</code></dt>
 <dd><p>Displays all input fields, checkboxes, dropdowns, and other relevant elements to the webpage.</p>
 </dd>
 <dt><a href="#wikiCode">wikiCode(element, dest)</a></dt>
 <dd><p>Updates a destination element with the sanitized value of a source element&#39;s value or content.</p>
 </dd>
-<dt><a href="#getDestElements">getDestElements(dest)</a> ÔçÆ <code>Array</code></dt>
+<dt><a href="#getDestElements">getDestElements(dest)</a> ⇒ <code>Array</code></dt>
 <dd><p>Returns an array of DOM elements with the specified name or ID.</p>
 </dd>
 <dt><a href="#checkboxWikiCode">checkboxWikiCode(element)</a></dt>
@@ -111,10 +111,10 @@ Also prepends the link with the <code>wikiLink</code> value.</p>
 <dt><a href="#updateCiv">updateCiv()</a></dt>
 <dd><p>Updates the research team and glyph region based on the current page data.</p>
 </dd>
-<dt><a href="#sanitiseString">sanitiseString(input)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#sanitiseString">sanitiseString(input)</a> ⇒ <code>string</code></dt>
 <dd><p>Sanitizes a given string by removing all non-link wiki markup, and trimming the result.</p>
 </dd>
-<dt><a href="#image">image(element)</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#image">image(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Handles a file input change event, sanitizes the filename, and generates wiki code.
 Throws an error if the file size is larger than 10MB.</p>
 </dd>
@@ -123,106 +123,106 @@ Throws an error if the file size is larger than 10MB.</p>
 based on the given <code>sectionName</code>. If called without arguments, initializes button element <code>data-display${id}</code>
 attributes for all buttons with class &#39;sectionToggle&#39;.</p>
 </dd>
-<dt><a href="#researchTeamDropdown">researchTeamDropdown([inputElement], [civ])</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#researchTeamDropdown">researchTeamDropdown([inputElement], [civ])</a> ⇒ <code>void</code></dt>
 <dd><p>Generates a dropdown for selecting a research team.</p>
 </dd>
-<dt><a href="#researchTeam">researchTeam()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#researchTeam">researchTeam()</a> ⇒ <code>void</code></dt>
 <dd><p>Adds a &quot;researchteam&quot; value to <code>pageData</code>, and displays it on the page.</p>
 <p>If no &quot;researchteam&quot; value is given, this function will add a default value based on the &quot;civilized&quot; value in <code>pageData</code>.</p>
 <p>Additionally, this function expands some &quot;civilized&quot; specific &quot;researchteam&quot; values, and updates the displayed value on the page.</p>
 </dd>
-<dt><a href="#docBy">docBy()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#docBy">docBy()</a> ⇒ <code>void</code></dt>
 <dd><p>Adds documentation to a page if the documenter is not the same as the discoverer.
 If docByExternal is defined, it will call that function instead.</p>
 </dd>
-<dt><a href="#displayResearch">displayResearch()</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#displayResearch">displayResearch()</a> ⇒ <code>string</code></dt>
 <dd><p>Adjusts the researchteam for display in a sentence.</p>
 </dd>
-<dt><a href="#formatName">formatName(documenter)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#formatName">formatName(documenter)</a> ⇒ <code>string</code></dt>
 <dd><p>Formats a name to conform to wiki standards.
 Plain name is italicised, while a linked name has no formatting.</p>
 </dd>
-<dt><a href="#hideDiscoverer">hideDiscoverer([keepId], [removeId])</a> ÔçÆ <code>undefined</code></dt>
+<dt><a href="#hideDiscoverer">hideDiscoverer([keepId], [removeId])</a> ⇒ <code>undefined</code></dt>
 <dd><p>Hides the discoverer input fields for a set of paired inputs if one input is populated.
 If no input IDs are specified, shows all input fields.</p>
 </dd>
-<dt><a href="#addInfoBullet">addInfoBullet()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#addInfoBullet">addInfoBullet()</a> ⇒ <code>void</code></dt>
 <dd><p>Enables bulletpoint content if more than one sentence.</p>
 </dd>
-<dt><a href="#errorMessage">errorMessage(element, [msg])</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#errorMessage">errorMessage(element, [msg])</a> ⇒ <code>void</code></dt>
 <dd><p>Displays an error message for a given input element in a table cell.</p>
 </dd>
-<dt><a href="#validateCoords">validateCoords([error])</a> ÔçÆ <code>String</code></dt>
+<dt><a href="#validateCoords">validateCoords([error])</a> ⇒ <code>String</code></dt>
 <dd><p>Validates input coordinates in the format &quot;+/-ddd.dd, +/-ddd.dd&quot;. Throws an error message if the input is invalid.</p>
 </dd>
-<dt><a href="#hideInput">hideInput(element, [displayValue])</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#hideInput">hideInput(element, [displayValue])</a> ⇒ <code>void</code></dt>
 <dd><p>Hides an input cell and its label cell.</p>
 </dd>
-<dt><a href="#enPrefix">enPrefix(text, [dest])</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#enPrefix">enPrefix(text, [dest])</a> ⇒ <code>string</code></dt>
 <dd><p>Returns the English article &quot;a&quot; or &quot;an&quot; which should be used before a given word.</p>
 </dd>
-<dt><a href="#regexMatch">regexMatch(string, regex)</a> ÔçÆ <code>boolean</code></dt>
+<dt><a href="#regexMatch">regexMatch(string, regex)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Returns true if a string matches a given regular expression.</p>
 </dd>
-<dt><a href="#docByResearchteam">docByResearchteam(expected)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#docByResearchteam">docByResearchteam(expected)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns documentation text for a discovery page based on the research team that documented it.</p>
 </dd>
-<dt><a href="#shortenGHub">shortenGHub(civ)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#shortenGHub">shortenGHub(civ)</a> ⇒ <code>string</code></dt>
 <dd><p>Shortens a civilization name if it matches a specific abbreviation.</p>
 </dd>
-<dt><a href="#numberStats">numberStats(element, [decimals], [outputRaw])</a> ÔçÆ <code>string</code> | <code>object</code></dt>
+<dt><a href="#numberStats">numberStats(element, [decimals], [outputRaw])</a> ⇒ <code>string</code> | <code>object</code></dt>
 <dd><p>This function calculates the sum, average, minimum, and maximum of a set of numbers, and formats the results for display on a web page. If no arguments are provided, the function will automatically find and calculate the numbers for all elements with the <code>numberStats</code> property.</p>
 </dd>
-<dt><a href="#numberError">numberError(element, [value], [decimals], [outputRaw])</a> ÔçÆ <code>string</code> | <code>number</code></dt>
+<dt><a href="#numberError">numberError(element, [value], [decimals], [outputRaw])</a> ⇒ <code>string</code> | <code>number</code></dt>
 <dd><p>Validates that a given input element contains only numeric characters, and displays an error message if it doesn&#39;t.</p>
 </dd>
-<dt><a href="#getNumber">getNumber(number, [decimals], [outputRaw])</a> ÔçÆ <code>string</code> | <code>number</code></dt>
+<dt><a href="#getNumber">getNumber(number, [decimals], [outputRaw])</a> ⇒ <code>string</code> | <code>number</code></dt>
 <dd><p>Parses a string containing a number and returns it as a formatted number string or numeric value.</p>
 </dd>
 <dt><a href="#datalists">datalists(object)</a></dt>
 <dd><p>Creates HTML5 datalists with the provided entries and appends them to the <body> tag.</p>
 </dd>
-<dt><a href="#forceDatalist">forceDatalist(element)</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#forceDatalist">forceDatalist(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Validates the option selected in a datalist element.</p>
 </dd>
-<dt><a href="#checkDataIntegrity">checkDataIntegrity([simple])</a> ÔçÆ <code>boolean</code> | <code>string</code></dt>
+<dt><a href="#checkDataIntegrity">checkDataIntegrity([simple])</a> ⇒ <code>boolean</code> | <code>string</code></dt>
 <dd><p>Checks if the current page data is valid and has no issues with data integrity.</p>
 </dd>
-<dt><a href="#removeNewlines">removeNewlines(text)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#removeNewlines">removeNewlines(text)</a> ⇒ <code>string</code></dt>
 <dd><p>Removes all newlines from a given string.</p>
 </dd>
-<dt><a href="#getSelectedText">getSelectedText(section)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#getSelectedText">getSelectedText(section)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns the selected text within a given section of the wiki page, after performing some preprocessing to remove unwanted text.</p>
 </dd>
-<dt><a href="#enableTextMarking">enableTextMarking()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#enableTextMarking">enableTextMarking()</a> ⇒ <code>void</code></dt>
 <dd><p>Enables text marking on the page. If in debug mode, marks all text. Otherwise, marks only text that has errors.</p>
 </dd>
-<dt><a href="#preventCopy">preventCopy()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#preventCopy">preventCopy()</a> ⇒ <code>void</code></dt>
 <dd><p>Checks data integrity and displays an error message if data is missing or incorrect</p>
 </dd>
-<dt><a href="#assignDefaultValue">assignDefaultValue(element, [value])</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#assignDefaultValue">assignDefaultValue(element, [value])</a> ⇒ <code>void</code></dt>
 <dd><p>Assigns a default value to an element if it is empty</p>
 </dd>
-<dt><a href="#removeSection">removeSection(array)</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#removeSection">removeSection(array)</a> ⇒ <code>void</code></dt>
 <dd><p>Removes all sections in a given array</p>
 </dd>
-<dt><a href="#removeSpecificSection">removeSpecificSection(sectionName, [attribute])</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#removeSpecificSection">removeSpecificSection(sectionName, [attribute])</a> ⇒ <code>void</code></dt>
 <dd><p>Removes a specific section based on its name and an attribute</p>
 </dd>
-<dt><a href="#hideOrgName">hideOrgName()</a> ÔçÆ <code>void</code></dt>
+<dt><a href="#hideOrgName">hideOrgName()</a> ⇒ <code>void</code></dt>
 <dd><p>Hides the original name in wikicode if not provided</p>
 </dd>
-<dt><a href="#getChildIndex">getChildIndex(array, data)</a> ÔçÆ <code>number</code></dt>
+<dt><a href="#getChildIndex">getChildIndex(array, data)</a> ⇒ <code>number</code></dt>
 <dd><p>Returns the next available child index of an array of objects, based on a given property.</p>
 </dd>
-<dt><a href="#sortObj">sortObj(obj, [number])</a> ÔçÆ <code>Object</code></dt>
+<dt><a href="#sortObj">sortObj(obj, [number])</a> ⇒ <code>Object</code></dt>
 <dd><p>Sorts an object alphabetically by keys.</p>
 </dd>
-<dt><a href="#extractNumber">extractNumber(string)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#extractNumber">extractNumber(string)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string containing all the integers in a given string.
 This function only works for integers.</p>
 </dd>
-<dt><a href="#oddEven">oddEven(number)</a> ÔçÆ <code>string</code></dt>
+<dt><a href="#oddEven">oddEven(number)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string indicating whether a given number is even or odd.</p>
 </dd>
 </dl>
@@ -344,7 +344,7 @@ Functions are in the format 'functionName(params)' and can be assigned to each i
 **Kind**: global constant  
 <a name="addHuburbs"></a>
 
-## addHuburbs(object) ÔçÆ <code>void</code>
+## addHuburbs(object) ⇒ <code>void</code>
 Adds Galactic Hub huburb regions to an object.
 GHub has additional ship and MT hunting grounds
 
@@ -390,7 +390,7 @@ Assigns element functions to input elements on the page.
 
 <a name="getInputData"></a>
 
-## getInputData() ÔçÆ <code>Object</code>
+## getInputData() ⇒ <code>Object</code>
 Returns an object containing references to input elements on the page.
 
 **Kind**: global function  
@@ -403,13 +403,13 @@ Runs various startup functions when the page loads.
 **Kind**: global function  
 <a name="versionDropdown"></a>
 
-## versionDropdown() ÔçÆ <code>void</code>
+## versionDropdown() ⇒ <code>void</code>
 Creates a version dropdown menu in the app UI with custom text labels for certain options.
 
 **Kind**: global function  
 <a name="setDropdownOptions"></a>
 
-## setDropdownOptions(element, values, [texts]) ÔçÆ <code>undefined</code>
+## setDropdownOptions(element, values, [texts]) ⇒ <code>undefined</code>
 Sets the options in a dropdown element based on an array
 of values and corresponding text.
 
@@ -437,14 +437,14 @@ Assigns a function to an HTML element's event listener.
 
 <a name="autoShow"></a>
 
-## autoShow() ÔçÆ <code>void</code>
+## autoShow() ⇒ <code>void</code>
 Automatically sets up input fields, checkboxes, stores, and datalists with appropriate functions.
 
 **Kind**: global function  
 **Returns**: <code>void</code> - Nothing is returned by this function.  
 <a name="showAll"></a>
 
-## showAll() ÔçÆ <code>void</code>
+## showAll() ⇒ <code>void</code>
 Displays all input fields, checkboxes, dropdowns, and other relevant elements to the webpage.
 
 **Kind**: global function  
@@ -462,7 +462,7 @@ Updates a destination element with the sanitized value of a source element's val
 
 <a name="getDestElements"></a>
 
-## getDestElements(dest) ÔçÆ <code>Array</code>
+## getDestElements(dest) ⇒ <code>Array</code>
 Returns an array of DOM elements with the specified name or ID.
 
 **Kind**: global function  
@@ -545,7 +545,7 @@ Updates the research team and glyph region based on the current page data.
 **Kind**: global function  
 <a name="sanitiseString"></a>
 
-## sanitiseString(input) ÔçÆ <code>string</code>
+## sanitiseString(input) ⇒ <code>string</code>
 Sanitizes a given string by removing all non-link wiki markup, and trimming the result.
 
 **Kind**: global function  
@@ -562,13 +562,13 @@ const inputString = "this [[is]] a {test} [[with] some {extra} {markup} {mixed [
 const outputString = sanitiseString(inputString);
 ```
 
-* [sanitiseString(input)](#sanitiseString) ÔçÆ <code>string</code>
-    * [~removeSpecificMarkup(string, markup)](#sanitiseString..removeSpecificMarkup) ÔçÆ <code>string</code>
-    * [~skipFirst(string, char)](#sanitiseString..skipFirst) ÔçÆ <code>string</code>
+* [sanitiseString(input)](#sanitiseString) ⇒ <code>string</code>
+    * [~removeSpecificMarkup(string, markup)](#sanitiseString..removeSpecificMarkup) ⇒ <code>string</code>
+    * [~skipFirst(string, char)](#sanitiseString..skipFirst) ⇒ <code>string</code>
 
 <a name="sanitiseString..removeSpecificMarkup"></a>
 
-### sanitiseString~removeSpecificMarkup(string, markup) ÔçÆ <code>string</code>
+### sanitiseString~removeSpecificMarkup(string, markup) ⇒ <code>string</code>
 Removes all instances of a specific wiki markup character from a given string.
 
 **Kind**: inner method of [<code>sanitiseString</code>](#sanitiseString)  
@@ -581,7 +581,7 @@ Removes all instances of a specific wiki markup character from a given string.
 
 <a name="sanitiseString..skipFirst"></a>
 
-### sanitiseString~skipFirst(string, char) ÔçÆ <code>string</code>
+### sanitiseString~skipFirst(string, char) ⇒ <code>string</code>
 Removes the first occurrence of a given character in every occurrence of a double-wiki-markup-separated string.
 
 **Kind**: inner method of [<code>sanitiseString</code>](#sanitiseString)  
@@ -594,7 +594,7 @@ Removes the first occurrence of a given character in every occurrence of a doubl
 
 <a name="image"></a>
 
-## image(element) ÔçÆ <code>void</code>
+## image(element) ⇒ <code>void</code>
 Handles a file input change event, sanitizes the filename, and generates wiki code.
 Throws an error if the file size is larger than 10MB.
 
@@ -621,7 +621,7 @@ attributes for all buttons with class 'sectionToggle'.
 
 <a name="researchTeamDropdown"></a>
 
-## researchTeamDropdown([inputElement], [civ]) ÔçÆ <code>void</code>
+## researchTeamDropdown([inputElement], [civ]) ⇒ <code>void</code>
 Generates a dropdown for selecting a research team.
 
 **Kind**: global function  
@@ -633,7 +633,7 @@ Generates a dropdown for selecting a research team.
 
 <a name="researchTeam"></a>
 
-## researchTeam() ÔçÆ <code>void</code>
+## researchTeam() ⇒ <code>void</code>
 Adds a "researchteam" value to `pageData`, and displays it on the page.
 
 If no "researchteam" value is given, this function will add a default value based on the "civilized" value in `pageData`.
@@ -643,21 +643,21 @@ Additionally, this function expands some "civilized" specific "researchteam" val
 **Kind**: global function  
 <a name="docBy"></a>
 
-## docBy() ÔçÆ <code>void</code>
+## docBy() ⇒ <code>void</code>
 Adds documentation to a page if the documenter is not the same as the discoverer.
 If docByExternal is defined, it will call that function instead.
 
 **Kind**: global function  
 <a name="displayResearch"></a>
 
-## displayResearch() ÔçÆ <code>string</code>
+## displayResearch() ⇒ <code>string</code>
 Adjusts the researchteam for display in a sentence.
 
 **Kind**: global function  
 **Returns**: <code>string</code> - Returns a string that describes the research team  
 <a name="formatName"></a>
 
-## formatName(documenter) ÔçÆ <code>string</code>
+## formatName(documenter) ⇒ <code>string</code>
 Formats a name to conform to wiki standards.
 Plain name is italicised, while a linked name has no formatting.
 
@@ -670,7 +670,7 @@ Plain name is italicised, while a linked name has no formatting.
 
 <a name="hideDiscoverer"></a>
 
-## hideDiscoverer([keepId], [removeId]) ÔçÆ <code>undefined</code>
+## hideDiscoverer([keepId], [removeId]) ⇒ <code>undefined</code>
 Hides the discoverer input fields for a set of paired inputs if one input is populated.
 If no input IDs are specified, shows all input fields.
 
@@ -683,13 +683,13 @@ If no input IDs are specified, shows all input fields.
 
 <a name="addInfoBullet"></a>
 
-## addInfoBullet() ÔçÆ <code>void</code>
+## addInfoBullet() ⇒ <code>void</code>
 Enables bulletpoint content if more than one sentence.
 
 **Kind**: global function  
 <a name="errorMessage"></a>
 
-## errorMessage(element, [msg]) ÔçÆ <code>void</code>
+## errorMessage(element, [msg]) ⇒ <code>void</code>
 Displays an error message for a given input element in a table cell.
 
 **Kind**: global function  
@@ -701,7 +701,7 @@ Displays an error message for a given input element in a table cell.
 
 <a name="validateCoords"></a>
 
-## validateCoords([error]) ÔçÆ <code>String</code>
+## validateCoords([error]) ⇒ <code>String</code>
 Validates input coordinates in the format "+/-ddd.dd, +/-ddd.dd". Throws an error message if the input is invalid.
 
 **Kind**: global function  
@@ -718,7 +718,7 @@ validateCoords();
 ```
 <a name="hideInput"></a>
 
-## hideInput(element, [displayValue]) ÔçÆ <code>void</code>
+## hideInput(element, [displayValue]) ⇒ <code>void</code>
 Hides an input cell and its label cell.
 
 **Kind**: global function  
@@ -730,7 +730,7 @@ Hides an input cell and its label cell.
 
 <a name="enPrefix"></a>
 
-## enPrefix(text, [dest]) ÔçÆ <code>string</code>
+## enPrefix(text, [dest]) ⇒ <code>string</code>
 Returns the English article "a" or "an" which should be used before a given word.
 
 **Kind**: global function  
@@ -743,7 +743,7 @@ Returns the English article "a" or "an" which should be used before a given word
 
 <a name="regexMatch"></a>
 
-## regexMatch(string, regex) ÔçÆ <code>boolean</code>
+## regexMatch(string, regex) ⇒ <code>boolean</code>
 Returns true if a string matches a given regular expression.
 
 **Kind**: global function  
@@ -756,7 +756,7 @@ Returns true if a string matches a given regular expression.
 
 <a name="docByResearchteam"></a>
 
-## docByResearchteam(expected) ÔçÆ <code>string</code>
+## docByResearchteam(expected) ⇒ <code>string</code>
 Returns documentation text for a discovery page based on the research team that documented it.
 
 **Kind**: global function  
@@ -768,7 +768,7 @@ Returns documentation text for a discovery page based on the research team that 
 
 <a name="shortenGHub"></a>
 
-## shortenGHub(civ) ÔçÆ <code>string</code>
+## shortenGHub(civ) ⇒ <code>string</code>
 Shortens a civilization name if it matches a specific abbreviation.
 
 **Kind**: global function  
@@ -780,7 +780,7 @@ Shortens a civilization name if it matches a specific abbreviation.
 
 <a name="numberStats"></a>
 
-## numberStats(element, [decimals], [outputRaw]) ÔçÆ <code>string</code> \| <code>object</code>
+## numberStats(element, [decimals], [outputRaw]) ⇒ <code>string</code> \| <code>object</code>
 This function calculates the sum, average, minimum, and maximum of a set of numbers, and formats the results for display on a web page. If no arguments are provided, the function will automatically find and calculate the numbers for all elements with the `numberStats` property.
 
 **Kind**: global function  
@@ -794,7 +794,7 @@ This function calculates the sum, average, minimum, and maximum of a set of numb
 
 <a name="numberError"></a>
 
-## numberError(element, [value], [decimals], [outputRaw]) ÔçÆ <code>string</code> \| <code>number</code>
+## numberError(element, [value], [decimals], [outputRaw]) ⇒ <code>string</code> \| <code>number</code>
 Validates that a given input element contains only numeric characters, and displays an error message if it doesn't.
 
 **Kind**: global function  
@@ -809,7 +809,7 @@ Validates that a given input element contains only numeric characters, and displ
 
 <a name="getNumber"></a>
 
-## getNumber(number, [decimals], [outputRaw]) ÔçÆ <code>string</code> \| <code>number</code>
+## getNumber(number, [decimals], [outputRaw]) ⇒ <code>string</code> \| <code>number</code>
 Parses a string containing a number and returns it as a formatted number string or numeric value.
 
 **Kind**: global function  
@@ -839,7 +839,7 @@ datalists({datalist1: ["entry1", "entry2"]});
 ```
 <a name="forceDatalist"></a>
 
-## forceDatalist(element) ÔçÆ <code>void</code>
+## forceDatalist(element) ⇒ <code>void</code>
 Validates the option selected in a datalist element.
 
 **Kind**: global function  
@@ -850,7 +850,7 @@ Validates the option selected in a datalist element.
 
 <a name="checkDataIntegrity"></a>
 
-## checkDataIntegrity([simple]) ÔçÆ <code>boolean</code> \| <code>string</code>
+## checkDataIntegrity([simple]) ⇒ <code>boolean</code> \| <code>string</code>
 Checks if the current page data is valid and has no issues with data integrity.
 
 **Kind**: global function  
@@ -862,7 +862,7 @@ Checks if the current page data is valid and has no issues with data integrity.
 
 <a name="removeNewlines"></a>
 
-## removeNewlines(text) ÔçÆ <code>string</code>
+## removeNewlines(text) ⇒ <code>string</code>
 Removes all newlines from a given string.
 
 **Kind**: global function  
@@ -874,7 +874,7 @@ Removes all newlines from a given string.
 
 <a name="getSelectedText"></a>
 
-## getSelectedText(section) ÔçÆ <code>string</code>
+## getSelectedText(section) ⇒ <code>string</code>
 Returns the selected text within a given section of the wiki page, after performing some preprocessing to remove unwanted text.
 
 **Kind**: global function  
@@ -886,19 +886,19 @@ Returns the selected text within a given section of the wiki page, after perform
 
 <a name="enableTextMarking"></a>
 
-## enableTextMarking() ÔçÆ <code>void</code>
+## enableTextMarking() ⇒ <code>void</code>
 Enables text marking on the page. If in debug mode, marks all text. Otherwise, marks only text that has errors.
 
 **Kind**: global function  
 <a name="preventCopy"></a>
 
-## preventCopy() ÔçÆ <code>void</code>
+## preventCopy() ⇒ <code>void</code>
 Checks data integrity and displays an error message if data is missing or incorrect
 
 **Kind**: global function  
 <a name="assignDefaultValue"></a>
 
-## assignDefaultValue(element, [value]) ÔçÆ <code>void</code>
+## assignDefaultValue(element, [value]) ⇒ <code>void</code>
 Assigns a default value to an element if it is empty
 
 **Kind**: global function  
@@ -910,7 +910,7 @@ Assigns a default value to an element if it is empty
 
 <a name="removeSection"></a>
 
-## removeSection(array) ÔçÆ <code>void</code>
+## removeSection(array) ⇒ <code>void</code>
 Removes all sections in a given array
 
 **Kind**: global function  
@@ -921,7 +921,7 @@ Removes all sections in a given array
 
 <a name="removeSpecificSection"></a>
 
-## removeSpecificSection(sectionName, [attribute]) ÔçÆ <code>void</code>
+## removeSpecificSection(sectionName, [attribute]) ⇒ <code>void</code>
 Removes a specific section based on its name and an attribute
 
 **Kind**: global function  
@@ -933,13 +933,13 @@ Removes a specific section based on its name and an attribute
 
 <a name="hideOrgName"></a>
 
-## hideOrgName() ÔçÆ <code>void</code>
+## hideOrgName() ⇒ <code>void</code>
 Hides the original name in wikicode if not provided
 
 **Kind**: global function  
 <a name="getChildIndex"></a>
 
-## getChildIndex(array, data) ÔçÆ <code>number</code>
+## getChildIndex(array, data) ⇒ <code>number</code>
 Returns the next available child index of an array of objects, based on a given property.
 
 **Kind**: global function  
@@ -952,7 +952,7 @@ Returns the next available child index of an array of objects, based on a given 
 
 <a name="sortObj"></a>
 
-## sortObj(obj, [number]) ÔçÆ <code>Object</code>
+## sortObj(obj, [number]) ⇒ <code>Object</code>
 Sorts an object alphabetically by keys.
 
 **Kind**: global function  
@@ -965,7 +965,7 @@ Sorts an object alphabetically by keys.
 
 <a name="extractNumber"></a>
 
-## extractNumber(string) ÔçÆ <code>string</code>
+## extractNumber(string) ⇒ <code>string</code>
 Returns a string containing all the integers in a given string.
 This function only works for integers.
 
@@ -978,7 +978,7 @@ This function only works for integers.
 
 <a name="oddEven"></a>
 
-## oddEven(number) ÔçÆ <code>string</code>
+## oddEven(number) ⇒ <code>string</code>
 Returns a string indicating whether a given number is even or odd.
 
 **Kind**: global function  
