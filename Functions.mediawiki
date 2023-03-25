@@ -1,0 +1,10 @@
+==Functions==
+The functions are sorted by their file.
+
+===common===
+[[common.js]]
+
+===pages===
+[[base.js]]
+
+===
