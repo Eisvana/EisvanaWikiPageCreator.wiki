@@ -27,6 +27,9 @@
 <dt><a href="#pageData">pageData</a> : <code>Object</code></dt>
 <dd><p>An object that contains page data.</p>
 </dd>
+<dt><a href="#cachedHTML">cachedHTML</a> : <code>Object</code></dt>
+<dd><p>A object that contains cached HTML snippets.</p>
+</dd>
 <dt><a href="#dataIntegrityObj">dataIntegrityObj</a> : <code>Object</code></dt>
 <dd><p>Object used to store the current page data and check for data integrity issues.</p>
 </dd>
@@ -55,8 +58,8 @@ GHub has additional ship and MT hunting grounds</p>
 <dt><a href="#addOutputs">addOutputs()</a></dt>
 <dd><p>Finds all output elements in the current page and adds their names or IDs (whichever exists) to the commonElements list of output names/IDs.</p>
 </dd>
-<dt><a href="#updateGlobalElements">updateGlobalElements(object)</a></dt>
-<dd><p>Updates the globalElements object with the values of the object parameter. The object parameter must be an object with properties that correspond to the sections of the page (e.g. &quot;inputSection&quot;, &quot;outputSection&quot;, etc.). Each property&#39;s value should be an object with properties that correspond to the element IDs within those sections. The value of each of those properties should either be the ID of the element or an array of DOM elements.</p>
+<dt><a href="#updateGlobalElements">updateGlobalElements(object, [dom])</a></dt>
+<dd><p>Updates global elements with values from an object.</p>
 </dd>
 <dt><a href="#assignElementFunctions">assignElementFunctions(object)</a></dt>
 <dd><p>Assigns element functions to input elements on the page.</p>
@@ -66,6 +69,9 @@ GHub has additional ship and MT hunting grounds</p>
 </dd>
 <dt><a href="#startUp">startUp()</a></dt>
 <dd><p>Runs various startup functions when the page loads.</p>
+</dd>
+<dt><a href="#preloadHTML">preloadHTML()</a> ⇒ <code>void</code></dt>
+<dd><p>Preloads HTML files from the <code>cachedHTML</code> object</p>
 </dd>
 <dt><a href="#versionDropdown">versionDropdown()</a> ⇒ <code>void</code></dt>
 <dd><p>Creates a version dropdown menu in the app UI with custom text labels for certain options.</p>
@@ -227,6 +233,9 @@ This function only works for integers.</p>
 <dt><a href="#oddEven">oddEven(number)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string indicating whether a given number is even or odd.</p>
 </dd>
+<dt><a href="#loadHTML">loadHTML(url, [varObj])</a> ⇒ <code>Promise.&lt;Document&gt;</code></dt>
+<dd><p>Load and parse HTML from a given URL and replace specified variables.</p>
+</dd>
 </dl>
 
 ## Typedefs
@@ -277,6 +286,12 @@ An object that contains links.
 
 ## pageData : <code>Object</code>
 An object that contains page data.
+
+**Kind**: global constant  
+<a name="cachedHTML"></a>
+
+## cachedHTML : <code>Object</code>
+A object that contains cached HTML snippets.
 
 **Kind**: global constant  
 <a name="dataIntegrityObj"></a>
@@ -351,14 +366,15 @@ Finds all output elements in the current page and adds their names or IDs (which
 **Kind**: global function  
 <a name="updateGlobalElements"></a>
 
-## updateGlobalElements(object)
-Updates the globalElements object with the values of the object parameter. The object parameter must be an object with properties that correspond to the sections of the page (e.g. "inputSection", "outputSection", etc.). Each property's value should be an object with properties that correspond to the element IDs within those sections. The value of each of those properties should either be the ID of the element or an array of DOM elements.
+## updateGlobalElements(object, [dom])
+Updates global elements with values from an object.
 
 **Kind**: global function  
 
-| Param | Type | Description |
-| --- | --- | --- |
-| object | <code>Object</code> | The object whose values will be used to update globalElements. |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| object | <code>Object</code> |  | The object containing values to be updated. |
+| [dom] | <code>Object</code> | <code>document</code> | The document object to use for looking up elements. |
 
 <a name="assignElementFunctions"></a>
 
@@ -382,6 +398,12 @@ Returns an object containing references to input elements on the page.
 
 ## startUp()
 Runs various startup functions when the page loads.
+
+**Kind**: global function  
+<a name="preloadHTML"></a>
+
+## preloadHTML() ⇒ <code>void</code>
+Preloads HTML files from the `cachedHTML` object
 
 **Kind**: global function  
 <a name="versionDropdown"></a>
@@ -969,6 +991,20 @@ Returns a string indicating whether a given number is even or odd.
 | Param | Type | Description |
 | --- | --- | --- |
 | number | <code>number</code> | The number to check. |
+
+<a name="loadHTML"></a>
+
+## loadHTML(url, [varObj]) ⇒ <code>Promise.&lt;Document&gt;</code>
+Load and parse HTML from a given URL and replace specified variables.
+
+**Kind**: global function  
+**Returns**: <code>Promise.&lt;Document&gt;</code> - - A promise that resolves with the parsed HTML DOM of the loaded file.
+The loaded HTML is cached in the `cachedHTML` object to improve performance on subsequent calls.  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| url | <code>string</code> | The URL of the HTML file to load. |
+| [varObj] | <code>Object</code> | An object containing key-value pairs to replace in the loaded HTML. |
 
 <a name="RegionsObject"></a>
 
