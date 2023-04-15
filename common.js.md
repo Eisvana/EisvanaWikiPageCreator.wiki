@@ -58,7 +58,7 @@ GHub has additional ship and MT hunting grounds</p>
 <dt><a href="#addOutputs">addOutputs()</a></dt>
 <dd><p>Finds all output elements in the current page and adds their names or IDs (whichever exists) to the commonElements list of output names/IDs.</p>
 </dd>
-<dt><a href="#updateGlobalElements">updateGlobalElements(object, [dom])</a></dt>
+<dt><a href="#updateGlobalElements">updateGlobalElements(object)</a></dt>
 <dd><p>Updates global elements with values from an object.</p>
 </dd>
 <dt><a href="#assignElementFunctions">assignElementFunctions(object)</a></dt>
@@ -366,15 +366,14 @@ Finds all output elements in the current page and adds their names or IDs (which
 **Kind**: global function  
 <a name="updateGlobalElements"></a>
 
-## updateGlobalElements(object, [dom])
+## updateGlobalElements(object)
 Updates global elements with values from an object.
 
 **Kind**: global function  
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| object | <code>Object</code> |  | The object containing values to be updated. |
-| [dom] | <code>Object</code> | <code>document</code> | The document object to use for looking up elements. |
+| Param | Type | Description |
+| --- | --- | --- |
+| object | <code>Object</code> | The object containing values to be updated. |
 
 <a name="assignElementFunctions"></a>
 
