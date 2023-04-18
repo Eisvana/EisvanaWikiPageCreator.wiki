@@ -204,7 +204,6 @@ Creates an array of gallery images based on the current page data.
 Object containing data related to different types of ships. The pattern is repeated for all ship types.
 
 **Kind**: global typedef  
-**Propety**: <code>string[]</code> Freighter.accessories - The different accessories for Freighter ships.  
 **Properties**
 
 | Name | Type | Description |
@@ -221,6 +220,7 @@ Object containing data related to different types of ships. The pattern is repea
 | Freighter.techslots.Large | <code>string</code> | The number of tech slots of large Freighter ships. |
 | Freighter.subtypes | <code>Array.&lt;string&gt;</code> | The different subtypes of Freighter ships. |
 | Freighter.secParts | <code>Array.&lt;string&gt;</code> | The different secondary parts for Freighter ships. |
+| Freighter.accessories | <code>Array.&lt;string&gt;</code> | The different accessories for Freighter ships. |
 | Freighter.miscParts | <code>Array.&lt;string&gt;</code> | The different miscellaneous parts for Freighter ships. |
 | Freighter.sections | <code>Object</code> | The different sections of the Freighter ship builder. |
 | Freighter.sections.subtypeInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of subtype input. |

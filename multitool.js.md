@@ -16,7 +16,7 @@
 <dt><a href="#acquirementGallery">acquirementGallery()</a> ⇒ <code>undefined</code></dt>
 <dd><p>Handles acquisition gallery images, retrieves type and highlights location, and generates code array.</p>
 </dd>
-<dt><a href="#autoRoyal">autoRoyal()</a> ⇒ <code>void</code></dt>
+<dt><a href="#autoMTType">autoMTType()</a> ⇒ <code>void</code></dt>
 <dd><p>Automatically switches to Sentinel Pillar when Royal is selected.</p>
 </dd>
 <dt><a href="#MTType">MTType()</a> ⇒ <code>void</code></dt>
@@ -34,14 +34,22 @@ Otherwise, shows the input field.</p>
 <dd><p>Hide cost input element if Sentinel Pillar is selected.
 If cost element exists, its <code>value</code> property will be emptied and it will fire the <code>oninput</code> event.</p>
 </dd>
+<dt><a href="#hideAddons">hideAddons()</a> ⇒ <code>void</code></dt>
+<dd><p>Hides the crystal addons input box if the page type is &#39;Royal&#39; or &#39;Sentinel&#39;</p>
+</dd>
+<dt><a href="#autoSentinel">autoSentinel(input)</a> ⇒ <code>undefined</code></dt>
+<dd><p>Automatically sets the type input of a global element to &#39;Sentinel&#39;
+and hides certain input elements depending on the value of &#39;input&#39;.</p>
+</dd>
 <dt><a href="#albumDescExternal">albumDescExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string that describes the acquisition status of an album in external mode.</p>
 </dd>
 <dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>string</code></dt>
 <dd><p>Generates a link for the multi-tool catalog album based on the pageData properties.</p>
 </dd>
-<dt><a href="#generateGalleryArray">generateGalleryArray(None)</a> ⇒ <code>void</code></dt>
-<dd><p>Generates an array of strings to be used in the gallery section on a page.</p>
+<dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>undefined</code></dt>
+<dd><p>Generates an array for use in a gallery. The function uses pageData&#39;s location property to determine whether to include
+the &#39;Minor Settlement&#39;, &#39;Sentinel Pillar&#39;, and &#39;Harmonic Camp&#39; locations, or remove them from the array.</p>
 </dd>
 </dl>
 
@@ -99,9 +107,9 @@ Fills picture object with image and description.
 | img | <code>string</code> | An image source. |
 | desc | <code>string</code> | A picture description. |
 
-<a name="autoRoyal"></a>
+<a name="autoMTType"></a>
 
-## autoRoyal() ⇒ <code>void</code>
+## autoMTType() ⇒ <code>void</code>
 Automatically switches to Sentinel Pillar when Royal is selected.
 
 **Kind**: global function  
@@ -132,6 +140,24 @@ Hide cost input element if Sentinel Pillar is selected.
 If cost element exists, its `value` property will be emptied and it will fire the `oninput` event.
 
 **Kind**: global function  
+<a name="hideAddons"></a>
+
+## hideAddons() ⇒ <code>void</code>
+Hides the crystal addons input box if the page type is 'Royal' or 'Sentinel'
+
+**Kind**: global function  
+<a name="autoSentinel"></a>
+
+## autoSentinel(input) ⇒ <code>undefined</code>
+Automatically sets the type input of a global element to 'Sentinel'
+and hides certain input elements depending on the value of 'input'.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| input | <code>object</code> | The input element to be checked. |
+
 <a name="albumDescExternal"></a>
 
 ## albumDescExternal() ⇒ <code>string</code>
@@ -156,15 +182,15 @@ Generates a link for the multi-tool catalog album based on the pageData properti
 **Returns**: <code>string</code> - - Link for the multi-tool catalog album.  
 <a name="generateGalleryArray"></a>
 
-## generateGalleryArray(None) ⇒ <code>void</code>
-Generates an array of strings to be used in the gallery section on a page.
+## generateGalleryArray() ⇒ <code>undefined</code>
+Generates an array for use in a gallery. The function uses pageData's location property to determine whether to include
+the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or remove them from the array.
 
 **Kind**: global function  
-**Returns**: <code>void</code> - None  
+**Returns**: <code>undefined</code> - Returns an array for use in a gallery.  
+**Throws**:
 
-| Param | Type |
-| --- | --- |
-| None | <code>void</code> | 
+- <code>TypeError</code> If `pageData` object or `location` property is not found, a TypeError is thrown.
 
 **Example**  
 ```js
