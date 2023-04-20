@@ -193,8 +193,8 @@ If no input IDs are specified, shows all input fields.</p>
 <dt><a href="#forceDatalist">forceDatalist(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Validates the option selected in a datalist element.</p>
 </dd>
-<dt><a href="#checkDataIntegrity">checkDataIntegrity([simple])</a> ⇒ <code>boolean</code> | <code>string</code></dt>
-<dd><p>Checks if the current page data is valid and has no issues with data integrity.</p>
+<dt><a href="#checkDataIntegrity">checkDataIntegrity([element], [simple])</a> ⇒ <code>string</code> | <code>false</code></dt>
+<dd><p>Checks the integrity of the page data and returns an error message if there&#39;s an issue.</p>
 </dd>
 <dt><a href="#removeNewlines">removeNewlines(text)</a> ⇒ <code>string</code></dt>
 <dd><p>Removes all newlines from a given string.</p>
@@ -853,15 +853,16 @@ Validates the option selected in a datalist element.
 
 <a name="checkDataIntegrity"></a>
 
-## checkDataIntegrity([simple]) ⇒ <code>boolean</code> \| <code>string</code>
-Checks if the current page data is valid and has no issues with data integrity.
+## checkDataIntegrity([element], [simple]) ⇒ <code>string</code> \| <code>false</code>
+Checks the integrity of the page data and returns an error message if there's an issue.
 
 **Kind**: global function  
-**Returns**: <code>boolean</code> \| <code>string</code> - Returns `false` if there are no issues with data integrity, and a string containing an error message if there is an issue.  
+**Returns**: <code>string</code> \| <code>false</code> - A string with an error message if a data integrity issue was found, or false otherwise.  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
-| [simple] | <code>boolean</code> | <code>false</code> | Whether to perform a simple check or a full check. |
+| [element] | <code>HTMLElement</code> | <code></code> | The HTML element related to the data check. |
+| [simple] | <code>boolean</code> | <code>false</code> | Indicates whether to perform a simple data check. |
 
 <a name="removeNewlines"></a>
 

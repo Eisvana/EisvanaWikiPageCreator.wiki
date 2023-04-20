@@ -58,6 +58,9 @@
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>void</code></dt>
 <dd><p>Creates an array of gallery images based on the current page data.</p>
 </dd>
+<dt><a href="#redirectPage">redirectPage()</a> ⇒ <code>boolean</code> | <code>string</code></dt>
+<dd><p>Redirects to a new page if the page name contains any Greek letters.</p>
+</dd>
 </dl>
 
 ## Typedefs
@@ -198,6 +201,13 @@ Returns the appropriate catalog name based on the properties of the pageData obj
 Creates an array of gallery images based on the current page data.
 
 **Kind**: global function  
+<a name="redirectPage"></a>
+
+## redirectPage() ⇒ <code>boolean</code> \| <code>string</code>
+Redirects to a new page if the page name contains any Greek letters.
+
+**Kind**: global function  
+**Returns**: <code>boolean</code> \| <code>string</code> - Either false if the page name doesn't contain Greek letters or a string with the name containing Greek letters replaced with their English transliterations.  
 <a name="ShipDataObject"></a>
 
 ## ShipDataObject : <code>Object</code>

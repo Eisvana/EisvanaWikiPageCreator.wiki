@@ -13,6 +13,9 @@
 <dt><a href="#buildDescriptor">buildDescriptor(descriptor, planetClass, filler)</a> ⇒ <code>string</code></dt>
 <dd><p>Builds a descriptor for a planet based on its planet class.</p>
 </dd>
+<dt><a href="#initialiseSectionInputs">initialiseSectionInputs(sectionSelector)</a> ⇒ <code>void</code></dt>
+<dd><p>Initialise form input fields.</p>
+</dd>
 </dl>
 
 <a name="docByExternal"></a>
@@ -97,3 +100,14 @@ Builds a descriptor for a planet based on its planet class.
 | descriptor | <code>string</code> | The descriptor to be used in the construction of the planet's name. |
 | planetClass | <code>string</code> | The classification of the planet, which will be incorporated into the constructed name. |
 | filler | <code>string</code> | A string to be added between the planet class and the descriptor for added emphasis in the name. |
+
+<a name="initialiseSectionInputs"></a>
+
+## initialiseSectionInputs(sectionSelector) ⇒ <code>void</code>
+Initialise form input fields.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| sectionSelector | <code>string</code> | CSS selector for the input fields to initialise. |

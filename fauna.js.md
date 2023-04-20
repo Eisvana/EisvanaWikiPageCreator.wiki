@@ -38,8 +38,8 @@
 <dd><p>Bundles property functions for gender, height, and weight.</p>
 </dd>
 <dt><a href="#hideAlbumEntry">hideAlbumEntry()</a> ⇒ <code>void</code></dt>
-<dd><p>This function modifies the visibility style property of globalElements.output.albumEntry and globalElements.output.albumActions
-based on the presence of the pageData.catalogue property. If pageData.catalogue is falsy, then the elements are hidden. Otherwise, they are visible.</p>
+<dd><p>Hides the album entry code and album actions buttons if <code>pageData.catalogue</code> is falsy,
+or shows them otherwise.</p>
 </dd>
 <dt><a href="#albumOtherExternal">albumOtherExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>This function puts the primary height of an album into the album entry.</p>
@@ -51,6 +51,9 @@ Then passes it to wikiCode function to generate wiki code.</p>
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>Array.&lt;String&gt;</code></dt>
 <dd><p>Generates an array of strings representing the different pages in the gallery.
 If pageData.gender2 is defined, the function sets the genders according to the creaturePrio() system.</p>
+</dd>
+<dt><a href="#redirectPage">redirectPage()</a> ⇒ <code>string</code> | <code>undefined</code></dt>
+<dd><p>Gives the pagename of the redirect if it is not equal the real pagename.</p>
 </dd>
 </dl>
 
@@ -142,15 +145,10 @@ Bundles property functions for gender, height, and weight.
 <a name="hideAlbumEntry"></a>
 
 ## hideAlbumEntry() ⇒ <code>void</code>
-This function modifies the visibility style property of globalElements.output.albumEntry and globalElements.output.albumActions
-based on the presence of the pageData.catalogue property. If pageData.catalogue is falsy, then the elements are hidden. Otherwise, they are visible.
+Hides the album entry code and album actions buttons if `pageData.catalogue` is falsy,
+or shows them otherwise.
 
 **Kind**: global function  
-**Example**  
-```js
-// Example usage:
-hideAlbumEntry();
-```
 <a name="albumOtherExternal"></a>
 
 ## albumOtherExternal() ⇒ <code>string</code>
@@ -173,3 +171,10 @@ If pageData.gender2 is defined, the function sets the genders according to the c
 
 **Kind**: global function  
 **Returns**: <code>Array.&lt;String&gt;</code> - An array of strings representing the different pages in the gallery.  
+<a name="redirectPage"></a>
+
+## redirectPage() ⇒ <code>string</code> \| <code>undefined</code>
+Gives the pagename of the redirect if it is not equal the real pagename.
+
+**Kind**: global function  
+**Returns**: <code>string</code> \| <code>undefined</code> - Returns the updated page name if the page has been renamed, otherwise returns undefined.  

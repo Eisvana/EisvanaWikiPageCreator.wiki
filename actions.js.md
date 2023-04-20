@@ -10,7 +10,7 @@
 <dt><a href="#downloadFile">downloadFile(button)</a> ⇒ <code>void</code></dt>
 <dd><p>Downloads a file with the name of the current page and content of globalElements.output.fullArticle.</p>
 </dd>
-<dt><a href="#createPage">createPage(element)</a></dt>
+<dt><a href="#createPage">createPage(element, [pagename])</a> ⇒ <code>void</code></dt>
 <dd><p>Disables pointer events on the given element, gets the name of the page,
 creates a wiki link, and assigns the link to the element.</p>
 </dd>
@@ -19,6 +19,9 @@ creates a wiki link, and assigns the link to the element.</p>
 checks if <code>dataIntegrity</code> is valid. If <code>dataIntegrity</code> is invalid,
 disables <code>element</code> and displays an error message. Otherwise, assigns
 the link to <code>element</code> and opens it in a new tab.</p>
+</dd>
+<dt><a href="#toggleRedirect">toggleRedirect()</a></dt>
+<dd><p>Toggles the display of copy and create redirect buttons.</p>
 </dd>
 </dl>
 
@@ -53,15 +56,16 @@ Downloads a file with the name of the current page and content of globalElements
 
 <a name="createPage"></a>
 
-## createPage(element)
+## createPage(element, [pagename]) ⇒ <code>void</code>
 Disables pointer events on the given element, gets the name of the page,
 creates a wiki link, and assigns the link to the element.
 
 **Kind**: global function  
 
-| Param | Type | Description |
-| --- | --- | --- |
-| element | <code>HTMLElement</code> | The element to assign the link to. |
+| Param | Type | Default | Description |
+| --- | --- | --- | --- |
+| element | <code>HTMLElement</code> |  | The element that the link should be assigned to. |
+| [pagename] | <code>string</code> | <code>&quot;pageData.name&quot;</code> | The name of the new wiki page. Defaults to the name specified in the pageData object. |
 
 <a name="assignLink"></a>
 
@@ -82,3 +86,9 @@ the link to `element` and opens it in a new tab.
 ```js
 assignLink(myAnchorElement, 'https://www.example.com')
 ```
+<a name="toggleRedirect"></a>
+
+## toggleRedirect()
+Toggles the display of copy and create redirect buttons.
+
+**Kind**: global function  
