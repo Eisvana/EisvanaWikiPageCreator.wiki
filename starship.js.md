@@ -237,6 +237,7 @@ Object containing data related to different types of ships. The pattern is repea
 | Freighter.sections.exoticInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of exotic input. |
 | Freighter.sections.pilotInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of pilot input. |
 | Freighter.sections.inventoryInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of inventory input. |
+| Freighter.sections.classInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of class input. |
 | Freighter.sections.maneuverBInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of maneuverability input. |
 | Freighter.sections.damageBInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of damage input. |
 | Freighter.sections.shieldBInput | <code>Array.&lt;string&gt;</code> | Controls the visibility of shield input. |
