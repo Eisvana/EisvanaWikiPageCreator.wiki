@@ -74,6 +74,9 @@ If no checkbox is supplied, adds element for all system extras checkboxes.</p>
 <dd><p>Generates an array for the page gallery based on the faction of the current page.
 If the faction is &#39;Uncharted&#39; or includes &#39;Abandoned&#39;, the last element is removed.</p>
 </dd>
+<dt><a href="#searchUpgrades">searchUpgrades(element)</a> ⇒ <code>void</code></dt>
+<dd><p>Searches for and highlights checkboxes based on a search term.</p>
+</dd>
 </dl>
 
 <a name="locationSentence"></a>
@@ -365,3 +368,13 @@ Generates an array for the page gallery based on the faction of the current page
 If the faction is 'Uncharted' or includes 'Abandoned', the last element is removed.
 
 **Kind**: global function  
+<a name="searchUpgrades"></a>
+
+## searchUpgrades(element) ⇒ <code>void</code>
+Searches for and highlights checkboxes based on a search term.
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>HTMLInputElement</code> | The input element to search with. |
