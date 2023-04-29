@@ -236,21 +236,6 @@ This function only works for integers.</p>
 <dt><a href="#loadHTML">loadHTML(url, [varObj])</a> ⇒ <code>Promise.&lt;Document&gt;</code></dt>
 <dd><p>Load and parse HTML from a given URL and replace specified variables.</p>
 </dd>
-<dt><a href="#addStar">addStar(element)</a></dt>
-<dd><p>Adds a star to the given element by calling the modifyStar function with the &#39;add&#39; parameter.</p>
-</dd>
-<dt><a href="#removeStar">removeStar(element)</a></dt>
-<dd><p>Removes a star from the given element by calling the modifyStar function with the &#39;remove&#39; parameter.</p>
-</dd>
-<dt><a href="#modifyStar">modifyStar(element, operation)</a></dt>
-<dd><p>Modifies the required label of a given element by adding or removing a star.</p>
-</dd>
-<dt><a href="#addStars">addStars(array)</a></dt>
-<dd><p>Adds a star to each element in the given array of input names.</p>
-</dd>
-<dt><a href="#requiredError">requiredError(input)</a> ⇒ <code>Array.&lt;boolean, string&gt;</code></dt>
-<dd><p>Highlights the input field with a red background color, and returns an error message indicating that the input is missing.</p>
-</dd>
 </dl>
 
 ## Typedefs
@@ -1020,63 +1005,6 @@ The loaded HTML is cached in the `cachedHTML` object to improve performance on s
 | --- | --- | --- |
 | url | <code>string</code> | The URL of the HTML file to load. |
 | [varObj] | <code>Object</code> | An object containing key-value pairs to replace in the loaded HTML. |
-
-<a name="addStar"></a>
-
-## addStar(element)
-Adds a star to the given element by calling the modifyStar function with the 'add' parameter.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | <code>HTMLElement</code> | The element to which the star will be added. |
-
-<a name="removeStar"></a>
-
-## removeStar(element)
-Removes a star from the given element by calling the modifyStar function with the 'remove' parameter.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | <code>HTMLElement</code> | The element from which the star will be removed. |
-
-<a name="modifyStar"></a>
-
-## modifyStar(element, operation)
-Modifies the required label of a given element by adding or removing a star.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | <code>HTMLElement</code> | The element whose label needs to be modified. |
-| operation | <code>string</code> | The operation to be performed on the label. Should be either 'add' or 'remove'. |
-
-<a name="addStars"></a>
-
-## addStars(array)
-Adds a star to each element in the given array of input names.
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| array | <code>Array.&lt;string&gt;</code> | An array of input names, represented as strings. |
-
-<a name="requiredError"></a>
-
-## requiredError(input) ⇒ <code>Array.&lt;boolean, string&gt;</code>
-Highlights the input field with a red background color, and returns an error message indicating that the input is missing.
-
-**Kind**: global function  
-**Returns**: <code>Array.&lt;boolean, string&gt;</code> - - An array containing a boolean and string value. The boolean value is always false, indicating that an error occurred. The string value is an error message indicating that the input is missing.  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| input | <code>string</code> | The name of the input field whose value is missing. |
 
 <a name="RegionsObject"></a>
 
