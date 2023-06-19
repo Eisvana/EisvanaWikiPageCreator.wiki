@@ -33,7 +33,7 @@ or shows them otherwise.</p></dd>
 <dt><a href="#noLineBreak">noLineBreak()</a></dt>
 <dd><p>Replaces line breaks in an input element's value with a single space.
 Then passes it to wikiCode function to generate wiki code.</p></dd>
-<dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>Array.&lt;String&gt;</code></dt>
+<dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>Array.&lt;string&gt;</code></dt>
 <dd><p>Generates an array of strings representing the different pages in the gallery.
 If pageData.gender2 is defined, the function sets the genders according to the creaturePrio() system.</p></dd>
 <dt><a href="#redirectPage">redirectPage()</a> ⇒ <code>string</code> | <code>undefined</code></dt>
@@ -150,12 +150,12 @@ Then passes it to wikiCode function to generate wiki code.</p>
 **Kind**: global function  
 <a name="generateGalleryArray"></a>
 
-## generateGalleryArray() ⇒ <code>Array.&lt;String&gt;</code>
+## generateGalleryArray() ⇒ <code>Array.&lt;string&gt;</code>
 <p>Generates an array of strings representing the different pages in the gallery.
 If pageData.gender2 is defined, the function sets the genders according to the creaturePrio() system.</p>
 
 **Kind**: global function  
-**Returns**: <code>Array.&lt;String&gt;</code> - <p>An array of strings representing the different pages in the gallery.</p>  
+**Returns**: <code>Array.&lt;string&gt;</code> - <p>An array of strings representing the different pages in the gallery.</p>  
 <a name="redirectPage"></a>
 
 ## redirectPage() ⇒ <code>string</code> \| <code>undefined</code>

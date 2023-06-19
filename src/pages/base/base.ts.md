@@ -1,7 +1,7 @@
 ## Functions
 
 <dl>
-<dt><a href="#validateDiscord">validateDiscord(inputElement)</a> ⇒ <code>void</code></dt>
+<dt><a href="#validateDiscord">validateDiscord()</a> ⇒ <code>void</code></dt>
 <dd><p>Validates Discord tags.</p></dd>
 <dt><a href="#validateReddit">validateReddit()</a> ⇒ <code>void</code></dt>
 <dd><p>Validates the input value for a Reddit user name and generates wiki code for it.</p></dd>
@@ -15,15 +15,10 @@
 
 <a name="validateDiscord"></a>
 
-## validateDiscord(inputElement) ⇒ <code>void</code>
+## validateDiscord() ⇒ <code>void</code>
 <p>Validates Discord tags.</p>
 
 **Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| inputElement | <code>Object</code> | <p>The input element to validate.</p> |
-
 <a name="validateReddit"></a>
 
 ## validateReddit() ⇒ <code>void</code>

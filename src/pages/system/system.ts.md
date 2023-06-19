@@ -33,7 +33,7 @@ or a modified version of the name if it contains more than one word.</p></dd>
 <dd><p>Generates links to biomes based on given element's value and destination planet number.</p></dd>
 <dt><a href="#infestedBiomeLinks">infestedBiomeLinks(dest, bool)</a> ⇒ <code>void</code></dt>
 <dd><p>Adds or removes links to the infested biome page depending on whether they are checked or not.</p></dd>
-<dt><a href="#setBiomeText">setBiomeText(array)</a> ⇒ <code>void</code></dt>
+<dt><a href="#setBiomeText">setBiomeText(obj)</a> ⇒ <code>void</code></dt>
 <dd><p>Set the text of specified elements with data from an array of values.</p></dd>
 <dt><a href="#expectedHubTagSentence">expectedHubTagSentence()</a> ⇒ <code>void</code></dt>
 <dd><p>Updates the output element to display the expected hub tag for the current system, based on its region and glyphs.</p></dd>
@@ -266,14 +266,14 @@ or a modified version of the name if it contains more than one word.</p>
 
 <a name="setBiomeText"></a>
 
-## setBiomeText(array) ⇒ <code>void</code>
+## setBiomeText(obj) ⇒ <code>void</code>
 <p>Set the text of specified elements with data from an array of values.</p>
 
 **Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
-| array | <code>Array</code> | <p>An array of values to use for setting the text.</p> |
+| obj | <code>Object</code> | <p>An array of values to use for setting the text.</p> |
 
 <a name="expectedHubTagSentence"></a>
 
@@ -298,11 +298,11 @@ const section = spaceStationSection();
 ```
 <a name="spaceStationSection..defaultDisplay"></a>
 
-### spaceStationSection~defaultDisplay(section) ⇒ <code>Boolean</code>
+### spaceStationSection~defaultDisplay(section) ⇒ <code>boolean</code>
 <p>Determines if the default display should be used for a space station section.</p>
 
 **Kind**: inner method of [<code>spaceStationSection</code>](#spaceStationSection)  
-**Returns**: <code>Boolean</code> - <p>Returns true if the default display should be used, false otherwise.</p>  
+**Returns**: <code>boolean</code> - <p>Returns true if the default display should be used, false otherwise.</p>  
 
 | Param | Type | Description |
 | --- | --- | --- |

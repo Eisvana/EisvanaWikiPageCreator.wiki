@@ -1,8 +1,6 @@
 ## Functions
 
 <dl>
-<dt><a href="#locGalaxy">locGalaxy()</a> ⇒ <code>undefined</code></dt>
-<dd><p>Adds region to location sentence.</p></dd>
 <dt><a href="#addInfo">addInfo()</a> ⇒ <code>void</code></dt>
 <dd><p>Adds information to globalElements.output based on pageData.catalogue and research team code.</p></dd>
 <dt><a href="#generateCatalogue">generateCatalogue()</a> ⇒ <code>void</code></dt>
@@ -11,12 +9,6 @@
 <dd><p>Sets the appearance of the organic frigate.</p></dd>
 </dl>
 
-<a name="locGalaxy"></a>
-
-## locGalaxy() ⇒ <code>undefined</code>
-<p>Adds region to location sentence.</p>
-
-**Kind**: global function  
 <a name="addInfo"></a>
 
 ## addInfo() ⇒ <code>void</code>

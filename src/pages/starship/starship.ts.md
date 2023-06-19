@@ -31,9 +31,9 @@
 <dd><p>Sets the actual appearance sentence of the specified creature, using the information provided in the input fields.</p></dd>
 <dt><a href="#albumOtherExternal">albumOtherExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>Fills economy, race, and coords for the &quot;other&quot; parameter on starship album entries.</p></dd>
-<dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>String</code></dt>
+<dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>string</code></dt>
 <dd><p>Generates a link to a starship catalog based on the properties of the pageData object.</p></dd>
-<dt><a href="#getCatalog">getCatalog()</a> ⇒ <code>String</code></dt>
+<dt><a href="#getCatalog">getCatalog()</a> ⇒ <code>string</code></dt>
 <dd><p>Returns the appropriate catalog name based on the properties of the pageData object.</p></dd>
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>void</code></dt>
 <dd><p>Creates an array of gallery images based on the current page data.</p></dd>
@@ -142,18 +142,18 @@
 **Returns**: <code>string</code> - <p>Returns a string that includes the filled-out properties.</p>  
 <a name="albumLinkGen"></a>
 
-## albumLinkGen() ⇒ <code>String</code>
+## albumLinkGen() ⇒ <code>string</code>
 <p>Generates a link to a starship catalog based on the properties of the pageData object.</p>
 
 **Kind**: global function  
-**Returns**: <code>String</code> - <p>The link to the appropriate starship catalog.</p>  
+**Returns**: <code>string</code> - <p>The link to the appropriate starship catalog.</p>  
 <a name="getCatalog"></a>
 
-## getCatalog() ⇒ <code>String</code>
+## getCatalog() ⇒ <code>string</code>
 <p>Returns the appropriate catalog name based on the properties of the pageData object.</p>
 
 **Kind**: global function  
-**Returns**: <code>String</code> - <p>The name of the corresponding starship catalog.</p>  
+**Returns**: <code>string</code> - <p>The name of the corresponding starship catalog.</p>  
 <a name="generateGalleryArray"></a>
 
 ## generateGalleryArray() ⇒ <code>void</code>

@@ -1,20 +1,16 @@
 ## Functions
 
 <dl>
-<dt><a href="#locGalaxy">locGalaxy()</a> ⇒ <code>void</code></dt>
-<dd><p>Adds region to location sentence</p></dd>
 <dt><a href="#addInfo">addInfo()</a> ⇒ <code>undefined</code></dt>
 <dd><p>Constructs additional information sentence.</p></dd>
-<dt><a href="#appearance">appearance(pageData, input)</a></dt>
+<dt><a href="#appearance">appearance()</a></dt>
 <dd><p>Calculate the appearance of a multi-tool based on pageData and assigns it to a given input element.</p></dd>
 <dt><a href="#acquirement">acquirement()</a> ⇒ <code>string</code></dt>
 <dd><p>Constructs the acquirement sentence.</p></dd>
 <dt><a href="#acquirementGallery">acquirementGallery()</a> ⇒ <code>undefined</code></dt>
 <dd><p>Handles acquisition gallery images, retrieves type and highlights location, and generates code array.</p></dd>
-<dt><a href="#autoMTType">autoMTType()</a> ⇒ <code>void</code></dt>
+<dt><a href="#autoMTLoc">autoMTLoc()</a> ⇒ <code>void</code></dt>
 <dd><p>Automatically switches to Sentinel Pillar when Royal is selected.</p></dd>
-<dt><a href="#MTType">MTType()</a> ⇒ <code>void</code></dt>
-<dd><p>Shows or hides the size dropdown based on the type of page being displayed and the selected size.</p></dd>
 <dt><a href="#hideLocName">hideLocName()</a></dt>
 <dd><p>Hides location name input fields if the location is in Space.
 Otherwise, shows the location name input fields.</p></dd>
@@ -38,12 +34,6 @@ and hides certain input elements depending on the value of 'input'.</p></dd>
 the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or remove them from the array.</p></dd>
 </dl>
 
-<a name="locGalaxy"></a>
-
-## locGalaxy() ⇒ <code>void</code>
-<p>Adds region to location sentence</p>
-
-**Kind**: global function  
 <a name="addInfo"></a>
 
 ## addInfo() ⇒ <code>undefined</code>
@@ -52,16 +42,10 @@ the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or rem
 **Kind**: global function  
 <a name="appearance"></a>
 
-## appearance(pageData, input)
+## appearance()
 <p>Calculate the appearance of a multi-tool based on pageData and assigns it to a given input element.</p>
 
 **Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| pageData | <code>Object</code> | <p>An object containing multi-tool data such as name, type, and colors.</p> |
-| input | <code>HTMLElement</code> | <p>The input element to assign the calculated appearance to.</p> |
-
 <a name="acquirement"></a>
 
 ## acquirement() ⇒ <code>string</code>
@@ -92,16 +76,10 @@ the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or rem
 | img | <code>string</code> | <p>An image source.</p> |
 | desc | <code>string</code> | <p>A picture description.</p> |
 
-<a name="autoMTType"></a>
+<a name="autoMTLoc"></a>
 
-## autoMTType() ⇒ <code>void</code>
+## autoMTLoc() ⇒ <code>void</code>
 <p>Automatically switches to Sentinel Pillar when Royal is selected.</p>
-
-**Kind**: global function  
-<a name="MTType"></a>
-
-## MTType() ⇒ <code>void</code>
-<p>Shows or hides the size dropdown based on the type of page being displayed and the selected size.</p>
 
 **Kind**: global function  
 <a name="hideLocName"></a>
@@ -141,7 +119,7 @@ and hides certain input elements depending on the value of 'input'.</p>
 
 | Param | Type | Description |
 | --- | --- | --- |
-| input | <code>object</code> | <p>The input element to be checked.</p> |
+| input | <code>Object</code> | <p>The input element to be checked.</p> |
 
 <a name="albumDescExternal"></a>
 

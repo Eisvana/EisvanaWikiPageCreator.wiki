@@ -5,7 +5,7 @@
 <dd><p>Generates discovered section sentences</p></dd>
 <dt><a href="#wikiCodePercentage">wikiCodePercentage(element)</a></dt>
 <dd><p>Add percentage sign to e-sell/buy property data for wikiCode output.</p></dd>
-<dt><a href="#autoInfested">autoInfested([element])</a> ⇒ <code>Boolean</code></dt>
+<dt><a href="#autoInfested">autoInfested([element])</a> ⇒ <code>boolean</code></dt>
 <dd><p>Determines whether or not the given element is infested, and updates the page accordingly.</p></dd>
 <dt><a href="#buildDescriptor">buildDescriptor(descriptor, planetClass, filler)</a> ⇒ <code>string</code></dt>
 <dd><p>Builds a descriptor for a planet based on its planet class.</p></dd>
@@ -72,11 +72,11 @@
 
 <a name="autoInfested"></a>
 
-## autoInfested([element]) ⇒ <code>Boolean</code>
+## autoInfested([element]) ⇒ <code>boolean</code>
 <p>Determines whether or not the given element is infested, and updates the page accordingly.</p>
 
 **Kind**: global function  
-**Returns**: <code>Boolean</code> - <ul>
+**Returns**: <code>boolean</code> - <ul>
 <li>If on a System page, returns true if the element is Infested, false otherwise. If on a Planet/Moon page, updates the output text and pageData object accordingly, and returns nothing.</li>
 </ul>  
 

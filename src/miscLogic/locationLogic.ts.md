@@ -13,6 +13,8 @@ is falsy, returns the description string.</p></dd>
 <dd><p>Returns the region number of a Hub region.</p></dd>
 <dt><a href="#regNr">regNr(regionName)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns the sentence part for the location section including the region number.</p></dd>
+<dt><a href="#locGalaxy">locGalaxy()</a> ⇒ <code>void</code></dt>
+<dd><p>Adds region to location sentence</p></dd>
 </dl>
 
 <a name="planetMoon"></a>
@@ -84,3 +86,10 @@ is falsy.</li>
 | Param | Type | Description |
 | --- | --- | --- |
 | regionName | <code>string</code> | <p>The name of the region</p> |
+
+<a name="locGalaxy"></a>
+
+## locGalaxy() ⇒ <code>void</code>
+<p>Adds region to location sentence</p>
+
+**Kind**: global function  
