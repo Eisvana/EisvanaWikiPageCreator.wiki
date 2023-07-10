@@ -8,7 +8,7 @@
 ## Functions
 
 <dl>
-<dt><a href="#explanation">explanation(heading, text, img)</a></dt>
+<dt><a href="#explanation">explanation(heading, text, image)</a></dt>
 <dd><p>Displays an explanation modal with optional text and image.</p></dd>
 <dt><a href="#addAllTooltips">addAllTooltips([dom])</a> ⇒ <code>void</code></dt>
 <dd><p>Adds a tooltip to all HTML elements with the class name 'tooltip'</p></dd>
@@ -22,7 +22,7 @@
 **Kind**: global variable  
 <a name="explanation"></a>
 
-## explanation(heading, text, img)
+## explanation(heading, text, image)
 <p>Displays an explanation modal with optional text and image.</p>
 
 **Kind**: global function  
@@ -31,7 +31,7 @@
 | --- | --- | --- |
 | heading | <code>string</code> | <p>The heading of the modal.</p> |
 | text | <code>string</code> | <p>The text content of the modal.</p> |
-| img | <code>string</code> | <p>The URL of the image to display in the modal.</p> |
+| image | <code>string</code> | <p>The URL of the image to display in the modal.</p> |
 
 <a name="addAllTooltips"></a>
 
