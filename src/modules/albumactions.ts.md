@@ -1,11 +1,3 @@
-## Members
-
-<dl>
-<dt><a href="#actionsDom">actionsDom</a> ⇒ <code>void</code></dt>
-<dd><p>Assigns a link to given element based on the album's PAGENAME.
-Expects external 'albumLinkGen()' function which returns the PAGENAME of the album.</p></dd>
-</dl>
-
 ## Constants
 
 <dl>
@@ -16,6 +8,9 @@ Expects external 'albumLinkGen()' function which returns the PAGENAME of the alb
 ## Functions
 
 <dl>
+<dt><a href="#albumLink">albumLink(element)</a> ⇒ <code>void</code></dt>
+<dd><p>Assigns a link to given element based on the album's PAGENAME.
+Expects external 'albumLinkGen()' function which returns the PAGENAME of the album.</p></dd>
 <dt><a href="#albumItemType">albumItemType()</a> ⇒ <code>string</code></dt>
 <dd><p>Sets the output value for the album item type (the part directly behind the civ in the heading).</p></dd>
 <dt><a href="#albumDesc">albumDesc()</a> ⇒ <code>undefined</code></dt>
@@ -38,24 +33,24 @@ Expects external 'albumLinkGen()' function which returns the PAGENAME of the alb
 <dd><p>Calls all functions related to album creation and updating.</p></dd>
 </dl>
 
-<a name="actionsDom"></a>
-
-## actionsDom ⇒ <code>void</code>
-<p>Assigns a link to given element based on the album's PAGENAME.
-Expects external 'albumLinkGen()' function which returns the PAGENAME of the album.</p>
-
-**Kind**: global variable  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| element | <code>Element</code> | <p>The element to assign the link to.</p> |
-
 <a name="actionsHTML"></a>
 
 ## actionsHTML : <code>string</code>
 <p>Represents the album actions HTML code.</p>
 
 **Kind**: global constant  
+<a name="albumLink"></a>
+
+## albumLink(element) ⇒ <code>void</code>
+<p>Assigns a link to given element based on the album's PAGENAME.
+Expects external 'albumLinkGen()' function which returns the PAGENAME of the album.</p>
+
+**Kind**: global function  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| element | <code>Element</code> | <p>The element to assign the link to.</p> |
+
 <a name="albumItemType"></a>
 
 ## albumItemType() ⇒ <code>string</code>

@@ -1,9 +1,6 @@
 ## Functions
 
 <dl>
-<dt><a href="#addHuburbs">addHuburbs(object)</a> ⇒ <code>void</code></dt>
-<dd><p>Adds Galactic Hub huburb regions to an object.
-GHub has additional ship and MT hunting grounds</p></dd>
 <dt><a href="#getInputData">getInputData()</a> ⇒ <code>Object</code></dt>
 <dd><p>Returns an object containing references to input elements on the page.</p></dd>
 <dt><a href="#versionDropdown">versionDropdown()</a> ⇒ <code>void</code></dt>
@@ -29,10 +26,6 @@ of values and corresponding text.</p></dd>
 <dd><p>Places a value from an element into an output element. Does not sanitize wikitext. Can also handle one-to-many relationships.</p></dd>
 <dt><a href="#addStaticPageData">addStaticPageData(key, value)</a></dt>
 <dd><p>Adds static page data to the pageData object. This data is read-only and cannot be changed or deleted.</p></dd>
-<dt><a href="#civ">civ()</a></dt>
-<dd><p>Extracts information based on the user's input about the civilization and saves it as an object.</p></dd>
-<dt><a href="#updateCiv">updateCiv()</a></dt>
-<dd><p>Updates the research team and glyph region based on the current page data.</p></dd>
 <dt><a href="#sanitiseString">sanitiseString(input)</a> ⇒ <code>string</code></dt>
 <dd><p>Sanitizes a given string by removing all non-link wiki markup, and trimming the result.</p></dd>
 <dt><a href="#image">image(element)</a> ⇒ <code>void</code></dt>
@@ -42,7 +35,7 @@ Throws an error if the file size is larger than 10MB.</p></dd>
 <dd><p>Toggles the visibility of all elements with a matching <code>data-${attributeName}</code> attribute
 based on the given <code>sectionName</code>. If called without arguments, initializes button element <code>data-display${id}</code>
 attributes for all buttons with class 'sectionToggle'.</p></dd>
-<dt><a href="#researchTeamDropdown">researchTeamDropdown([inputElement], [civ])</a> ⇒ <code>void</code></dt>
+<dt><a href="#researchTeamDropdown">researchTeamDropdown([inputElement])</a> ⇒ <code>void</code></dt>
 <dd><p>Generates a dropdown for selecting a research team.</p></dd>
 <dt><a href="#researchTeam">researchTeam()</a> ⇒ <code>void</code></dt>
 <dd><p>Adds a &quot;researchteam&quot; value to <code>pageData</code>, and displays it on the page.</p>
@@ -71,10 +64,8 @@ If no input IDs are specified, shows all input fields.</p></dd>
 <dd><p>Returns the English article &quot;a&quot; or &quot;an&quot; which should be used before a given word.</p></dd>
 <dt><a href="#regexMatch">regexMatch(string, regex)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Returns true if a string matches a given regular expression.</p></dd>
-<dt><a href="#docByResearchteam">docByResearchteam(expected)</a> ⇒ <code>string</code></dt>
+<dt><a href="#docByResearchteam">docByResearchteam()</a> ⇒ <code>string</code></dt>
 <dd><p>Returns documentation text for a discovery page based on the research team that documented it.</p></dd>
-<dt><a href="#shortenGHub">shortenGHub(civ)</a> ⇒ <code>string</code></dt>
-<dd><p>Shortens a civilization name if it matches a specific abbreviation.</p></dd>
 <dt><a href="#numberStats">numberStats(element, [decimals], [outputRaw])</a> ⇒ <code>string</code> | <code>Object</code></dt>
 <dd><p>This function calculates the sum, average, minimum, and maximum of a set of numbers, and formats the results for display on a web page. If no arguments are provided, the function will automatically find and calculate the numbers for all elements with the <code>numberStats</code> property.</p></dd>
 <dt><a href="#numberError">numberError(element, [value], [decimals], [outputRaw])</a> ⇒ <code>string</code> | <code>number</code></dt>
@@ -115,18 +106,6 @@ This function only works for integers.</p></dd>
 <dt><a href="#loadHTML">loadHTML(html, [varObj])</a> ⇒ <code>string</code> | <code>Document</code></dt>
 <dd><p>Replace specified variables in a HTML string, and add eventListeners to the resulting DOM.</p></dd>
 </dl>
-
-<a name="addHuburbs"></a>
-
-## addHuburbs(object) ⇒ <code>void</code>
-<p>Adds Galactic Hub huburb regions to an object.
-GHub has additional ship and MT hunting grounds</p>
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| object | <code>Object</code> | <p>The object to add Galactic Hub regions to</p> |
 
 <a name="getInputData"></a>
 
@@ -238,18 +217,6 @@ of values and corresponding text.</p>
 | key | <code>string</code> | <p>The key of the data to add.</p> |
 | value | <code>\*</code> | <p>The value of the data to add.</p> |
 
-<a name="civ"></a>
-
-## civ()
-<p>Extracts information based on the user's input about the civilization and saves it as an object.</p>
-
-**Kind**: global function  
-<a name="updateCiv"></a>
-
-## updateCiv()
-<p>Updates the research team and glyph region based on the current page data.</p>
-
-**Kind**: global function  
 <a name="sanitiseString"></a>
 
 ## sanitiseString(input) ⇒ <code>string</code>
@@ -328,7 +295,7 @@ attributes for all buttons with class 'sectionToggle'.</p>
 
 <a name="researchTeamDropdown"></a>
 
-## researchTeamDropdown([inputElement], [civ]) ⇒ <code>void</code>
+## researchTeamDropdown([inputElement]) ⇒ <code>void</code>
 <p>Generates a dropdown for selecting a research team.</p>
 
 **Kind**: global function  
@@ -336,7 +303,6 @@ attributes for all buttons with class 'sectionToggle'.</p>
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
 | [inputElement] | <code>HTMLInputElement</code> | <code>globalElements.input.researchTeam</code> | <p>The input element to generate the dropdown for.</p> |
-| [civ] | <code>string</code> | <code>&quot;pageData.civShort&quot;</code> | <p>The civilization to generate the dropdown for. Defaults to the current civilization.</p> |
 
 <a name="researchTeam"></a>
 
@@ -467,32 +433,13 @@ validateCoords();
 
 <a name="docByResearchteam"></a>
 
-## docByResearchteam(expected) ⇒ <code>string</code>
+## docByResearchteam() ⇒ <code>string</code>
 <p>Returns documentation text for a discovery page based on the research team that documented it.</p>
 
 **Kind**: global function  
 **Returns**: <code>string</code> - <ul>
 <li>The documentation text, including the research team name if it matches the expected abbreviation.</li>
 </ul>  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| expected | <code>string</code> | <p>The expected research team abbreviation (e.g., 'GHSH' or 'GHEC').</p> |
-
-<a name="shortenGHub"></a>
-
-## shortenGHub(civ) ⇒ <code>string</code>
-<p>Shortens a civilization name if it matches a specific abbreviation.</p>
-
-**Kind**: global function  
-**Returns**: <code>string</code> - <ul>
-<li>The shortened civilization name, or the original name if it doesn't match an abbreviation.</li>
-</ul>  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| civ | <code>string</code> | <p>The civilization name to shorten.</p> |
-
 <a name="numberStats"></a>
 
 ## numberStats(element, [decimals], [outputRaw]) ⇒ <code>string</code> \| <code>Object</code>

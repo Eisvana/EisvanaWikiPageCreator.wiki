@@ -1,7 +1,7 @@
-## Members
+## Constants
 
 <dl>
-<dt><a href="#explanationContent">explanationContent</a> : <code>Set</code></dt>
+<dt><a href="#cachedImages">cachedImages</a> : <code>Set</code></dt>
 <dd><p>A Set which holds images that have been previously loaded and cached.</p></dd>
 </dl>
 
@@ -14,12 +14,12 @@
 <dd><p>Adds a tooltip to all HTML elements with the class name 'tooltip'</p></dd>
 </dl>
 
-<a name="explanationContent"></a>
+<a name="cachedImages"></a>
 
-## explanationContent : <code>Set</code>
+## cachedImages : <code>Set</code>
 <p>A Set which holds images that have been previously loaded and cached.</p>
 
-**Kind**: global variable  
+**Kind**: global constant  
 <a name="explanation"></a>
 
 ## explanation(heading, text, image)

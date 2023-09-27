@@ -35,8 +35,8 @@ or a modified version of the name if it contains more than one word.</p></dd>
 <dd><p>Adds or removes links to the infested biome page depending on whether they are checked or not.</p></dd>
 <dt><a href="#setBiomeText">setBiomeText(obj)</a> ⇒ <code>void</code></dt>
 <dd><p>Set the text of specified elements with data from an array of values.</p></dd>
-<dt><a href="#expectedHubTagSentence">expectedHubTagSentence()</a> ⇒ <code>void</code></dt>
-<dd><p>Updates the output element to display the expected hub tag for the current system, based on its region and glyphs.</p></dd>
+<dt><a href="#expectedPrefixSentence">expectedPrefixSentence()</a> ⇒ <code>void</code></dt>
+<dd><p>Updates the output element to display the expected system name prefix for the current system, based on its region and glyphs.</p></dd>
 <dt><a href="#spaceStationSection">spaceStationSection()</a> ⇒ <code>Object</code></dt>
 <dd><p>Creates a section for a space station based on the input data.</p></dd>
 <dt><a href="#autoBH">autoBH()</a> ⇒ <code>undefined</code></dt>
@@ -275,10 +275,10 @@ or a modified version of the name if it contains more than one word.</p>
 | --- | --- | --- |
 | obj | <code>Object</code> | <p>An array of values to use for setting the text.</p> |
 
-<a name="expectedHubTagSentence"></a>
+<a name="expectedPrefixSentence"></a>
 
-## expectedHubTagSentence() ⇒ <code>void</code>
-<p>Updates the output element to display the expected hub tag for the current system, based on its region and glyphs.</p>
+## expectedPrefixSentence() ⇒ <code>void</code>
+<p>Updates the output element to display the expected system name prefix for the current system, based on its region and glyphs.</p>
 
 **Kind**: global function  
 <a name="spaceStationSection"></a>

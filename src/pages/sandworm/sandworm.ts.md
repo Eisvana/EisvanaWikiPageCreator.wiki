@@ -7,11 +7,7 @@ planet or moon the worm is on.</p></dd>
 <dt><a href="#autoSpawn">autoSpawn()</a> ⇒ <code>void</code></dt>
 <dd><p>Sets the <code>autospawn</code> value according to the user input and updates the <code>globalEelements.output.autoSpawn</code> element to reflect changes.</p></dd>
 <dt><a href="#catalogue">catalogue()</a> ⇒ <code>void</code></dt>
-<dd><p>Adds information to the wikiCode for a specific album after checking the pageData's civShort value.
-If it's &quot;GHub&quot;, it will add information to the &quot;GHEC Sandworm Album&quot;.
-If it's &quot;CalHub&quot;, it will add information to the &quot;CalHub Rare Fauna Album#Sandworm&quot; page.
-If it's &quot;EisHub&quot;, it will add information to the &quot;EisHub Shaihuluda Album&quot; page.
-Also adds a &quot;documented by GHEC&quot; sentence to the output.</p></dd>
+<dd><p>Adds information to the wikiCode for a specific album after checking the pageData's civShort value.</p></dd>
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>Array</code></dt>
 <dd><p>Generates an array of gallery items for the page</p></dd>
 </dl>
@@ -32,11 +28,7 @@ planet or moon the worm is on.</p>
 <a name="catalogue"></a>
 
 ## catalogue() ⇒ <code>void</code>
-<p>Adds information to the wikiCode for a specific album after checking the pageData's civShort value.
-If it's &quot;GHub&quot;, it will add information to the &quot;GHEC Sandworm Album&quot;.
-If it's &quot;CalHub&quot;, it will add information to the &quot;CalHub Rare Fauna Album#Sandworm&quot; page.
-If it's &quot;EisHub&quot;, it will add information to the &quot;EisHub Shaihuluda Album&quot; page.
-Also adds a &quot;documented by GHEC&quot; sentence to the output.</p>
+<p>Adds information to the wikiCode for a specific album after checking the pageData's civShort value.</p>
 
 **Kind**: global function  
 **Returns**: <code>void</code> - <p>No return value.</p>  
