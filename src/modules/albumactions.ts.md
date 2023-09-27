@@ -17,8 +17,6 @@ Expects external 'albumLinkGen()' function which returns the PAGENAME of the alb
 <dd><p>Updates the album description element on MT pages (after the album macro, used for MT pages).</p></dd>
 <dt><a href="#albumDiscoverer">albumDiscoverer()</a> ⇒ <code>string</code></dt>
 <dd><p>A function that retrieves information about the discoverer of an album.</p></dd>
-<dt><a href="#albumCiv">albumCiv()</a> ⇒ <code>void</code></dt>
-<dd><p>Sets the name of the civilization in the heading.</p></dd>
 <dt><a href="#albumName">albumName()</a> ⇒ <code>void</code></dt>
 <dd><p>Sets the name of the album in the global output element.</p></dd>
 <dt><a href="#albumOther">albumOther()</a> ⇒ <code>void</code></dt>
@@ -78,12 +76,6 @@ Expects external 'albumLinkGen()' function which returns the PAGENAME of the alb
 // Sample usage
 albumDiscoverer();
 ```
-<a name="albumCiv"></a>
-
-## albumCiv() ⇒ <code>void</code>
-<p>Sets the name of the civilization in the heading.</p>
-
-**Kind**: global function  
 <a name="albumName"></a>
 
 ## albumName() ⇒ <code>void</code>
