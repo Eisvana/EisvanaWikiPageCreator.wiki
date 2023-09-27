@@ -13,7 +13,7 @@
 <dd><p>This function handles the <code>oninput</code> event for the input field for glyph values.</p></dd>
 <dt><a href="#validateGlyphInput">validateGlyphInput(glyphString)</a> ⇒ <code>string</code></dt>
 <dd><p>This function validates a string of portal glyphs by filtering out invalid characters and truncating the result to 12 characters or less.</p></dd>
-<dt><a href="#validateGlyphs">validateGlyphs(glyphs, [regionObj])</a> ⇒ <code>Object</code> | <code>string</code></dt>
+<dt><a href="#validateGlyphs">validateGlyphs(glyphs)</a> ⇒ <code>Object</code> | <code>string</code></dt>
 <dd><p>This function validates a string of glyphs and returns the region object.</p></dd>
 <dt><a href="#glyphRegion">glyphRegion(glyphs)</a> ⇒ <code>string</code></dt>
 <dd><p>Validates whether a set of glyphs is a valid region and outputs the corresponding Wiki code for it.</p></dd>
@@ -91,7 +91,7 @@
 
 <a name="validateGlyphs"></a>
 
-## validateGlyphs(glyphs, [regionObj]) ⇒ <code>Object</code> \| <code>string</code>
+## validateGlyphs(glyphs) ⇒ <code>Object</code> \| <code>string</code>
 <p>This function validates a string of glyphs and returns the region object.</p>
 
 **Kind**: global function  
@@ -99,10 +99,9 @@
 <li>The region object or an empty string if the input does not contain 12 glyphs</li>
 </ul>  
 
-| Param | Type | Default | Description |
-| --- | --- | --- | --- |
-| glyphs | <code>string</code> |  | <p>The string of glyphs to validate</p> |
-| [regionObj] | <code>Object</code> | <code>regions</code> | <p>The object containing the region data</p> |
+| Param | Type | Description |
+| --- | --- | --- |
+| glyphs | <code>string</code> | <p>The string of glyphs to validate</p> |
 
 <a name="glyphRegion"></a>
 
