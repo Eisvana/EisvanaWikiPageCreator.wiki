@@ -3,7 +3,7 @@
 <dl>
 <dt><a href="#planetMoon">planetMoon([moon])</a> ⇒ <code>string</code></dt>
 <dd><p>Returns the type of celestial body based on whether a moon is present or not.</p></dd>
-<dt><a href="#planetMoonSentence">planetMoonSentence([planet], [moon])</a> ⇒ <code>string</code></dt>
+<dt><a href="#planetMoonSentence">planetMoonSentence([planet], [moon], [link])</a> ⇒ <code>string</code></dt>
 <dd><p>Sets the text content of <code>globalElements.output.celestialBody</code> to a sentence
 describing the input <code>planet</code> and <code>moon</code>. If <code>globalElements.output.celestialBody</code>
 is falsy, returns the description string.</p></dd>
@@ -29,7 +29,7 @@ is falsy, returns the description string.</p></dd>
 
 <a name="planetMoonSentence"></a>
 
-## planetMoonSentence([planet], [moon]) ⇒ <code>string</code>
+## planetMoonSentence([planet], [moon], [link]) ⇒ <code>string</code>
 <p>Sets the text content of <code>globalElements.output.celestialBody</code> to a sentence
 describing the input <code>planet</code> and <code>moon</code>. If <code>globalElements.output.celestialBody</code>
 is falsy, returns the description string.</p>
@@ -44,6 +44,7 @@ is falsy.</li>
 | --- | --- | --- | --- |
 | [planet] | <code>string</code> | <code>&quot;pageData.planet&quot;</code> | <p>The name of the planet to describe.</p> |
 | [moon] | <code>string</code> | <code>&quot;pageData.moon&quot;</code> | <p>The name of the moon to describe.</p> |
+| [link] | <code>boolean</code> | <code>false</code> | <p>Whether to link the word &quot;planet&quot;.</p> |
 
 <a name="getRegNumber"></a>
 

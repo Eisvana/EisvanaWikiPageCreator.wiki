@@ -99,11 +99,12 @@ If no input IDs are specified, shows all input fields.</p></dd>
 <dt><a href="#sortObj">sortObj(obj, [number])</a> ⇒ <code>Object</code></dt>
 <dd><p>Sorts an object alphabetically by keys.</p></dd>
 <dt><a href="#extractNumber">extractNumber(string)</a> ⇒ <code>string</code></dt>
-<dd><p>Returns a string containing all the integers in a given string.
-This function only works for integers.</p></dd>
+<dd><p>Returns a number containing all the integers in a given string.
+This function only works for integers.
+If there are no integers, returns an empty string.</p></dd>
 <dt><a href="#oddEven">oddEven(number)</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string indicating whether a given number is even or odd.</p></dd>
-<dt><a href="#loadHTML">loadHTML(html, [varObj])</a> ⇒ <code>string</code> | <code>Document</code></dt>
+<dt><a href="#loadHTML">loadHTML(html, [varObj], [funcArray])</a> ⇒ <code>string</code> | <code>Document</code></dt>
 <dd><p>Replace specified variables in a HTML string, and add eventListeners to the resulting DOM.</p></dd>
 </dl>
 
@@ -638,11 +639,12 @@ datalists({datalist1: ["entry1", "entry2"]});
 <a name="extractNumber"></a>
 
 ## extractNumber(string) ⇒ <code>string</code>
-<p>Returns a string containing all the integers in a given string.
-This function only works for integers.</p>
+<p>Returns a number containing all the integers in a given string.
+This function only works for integers.
+If there are no integers, returns an empty string.</p>
 
 **Kind**: global function  
-**Returns**: <code>string</code> - <p>A string containing all the integers in the input string.</p>  
+**Returns**: <code>string</code> - <p>A number containing all the integers in the input string. Returns an empty string if no integers were found.</p>  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -662,7 +664,7 @@ This function only works for integers.</p>
 
 <a name="loadHTML"></a>
 
-## loadHTML(html, [varObj]) ⇒ <code>string</code> \| <code>Document</code>
+## loadHTML(html, [varObj], [funcArray]) ⇒ <code>string</code> \| <code>Document</code>
 <p>Replace specified variables in a HTML string, and add eventListeners to the resulting DOM.</p>
 
 **Kind**: global function  
@@ -674,3 +676,4 @@ This function only works for integers.</p>
 | --- | --- | --- |
 | html | <code>string</code> | <p>The string of HTML to be edited.</p> |
 | [varObj] | <code>Object</code> | <p>An object containing key-value pairs to replace in the loaded HTML.</p> |
+| [funcArray] | <code>Object</code> | <p>An ElementFunctions array containing event listeners to put in the loaded HTML.</p> |

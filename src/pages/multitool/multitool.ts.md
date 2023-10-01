@@ -10,7 +10,9 @@
 <dt><a href="#acquirementGallery">acquirementGallery()</a> ⇒ <code>undefined</code></dt>
 <dd><p>Handles acquisition gallery images, retrieves type and highlights location, and generates code array.</p></dd>
 <dt><a href="#autoMTLoc">autoMTLoc()</a> ⇒ <code>void</code></dt>
-<dd><p>Automatically switches to Sentinel Pillar when Royal is selected.</p></dd>
+<dd><p>Automatically switches location when a specific type is selected.</p></dd>
+<dt><a href="#autoMTType">autoMTType()</a> ⇒ <code>void</code></dt>
+<dd><p>Automatically switches type when a specific location is selected.</p></dd>
 <dt><a href="#hideLocName">hideLocName()</a></dt>
 <dd><p>Hides location name input fields if the location is in Space.
 Otherwise, shows the location name input fields.</p></dd>
@@ -21,10 +23,7 @@ Otherwise, shows the input field.</p></dd>
 <dd><p>Hide cost input element if Sentinel Pillar is selected.
 If cost element exists, its <code>value</code> property will be emptied and it will fire the <code>oninput</code> event.</p></dd>
 <dt><a href="#hideAddons">hideAddons()</a> ⇒ <code>void</code></dt>
-<dd><p>Hides the crystal addons input box if the page type is 'Royal' or 'Sentinel'</p></dd>
-<dt><a href="#autoSentinel">autoSentinel(input)</a> ⇒ <code>undefined</code></dt>
-<dd><p>Automatically sets the type input of a global element to 'Sentinel'
-and hides certain input elements depending on the value of 'input'.</p></dd>
+<dd><p>Hides the crystal addons input box if the page type is 'Royal', 'Sentinel' or 'Atlantid'</p></dd>
 <dt><a href="#albumDescExternal">albumDescExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string that describes the acquisition status of an album in external mode.</p></dd>
 <dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>string</code></dt>
@@ -79,7 +78,13 @@ the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or rem
 <a name="autoMTLoc"></a>
 
 ## autoMTLoc() ⇒ <code>void</code>
-<p>Automatically switches to Sentinel Pillar when Royal is selected.</p>
+<p>Automatically switches location when a specific type is selected.</p>
+
+**Kind**: global function  
+<a name="autoMTType"></a>
+
+## autoMTType() ⇒ <code>void</code>
+<p>Automatically switches type when a specific location is selected.</p>
 
 **Kind**: global function  
 <a name="hideLocName"></a>
@@ -106,21 +111,9 @@ If cost element exists, its <code>value</code> property will be emptied and it w
 <a name="hideAddons"></a>
 
 ## hideAddons() ⇒ <code>void</code>
-<p>Hides the crystal addons input box if the page type is 'Royal' or 'Sentinel'</p>
+<p>Hides the crystal addons input box if the page type is 'Royal', 'Sentinel' or 'Atlantid'</p>
 
 **Kind**: global function  
-<a name="autoSentinel"></a>
-
-## autoSentinel(input) ⇒ <code>undefined</code>
-<p>Automatically sets the type input of a global element to 'Sentinel'
-and hides certain input elements depending on the value of 'input'.</p>
-
-**Kind**: global function  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| input | <code>Object</code> | <p>The input element to be checked.</p> |
-
 <a name="albumDescExternal"></a>
 
 ## albumDescExternal() ⇒ <code>string</code>
