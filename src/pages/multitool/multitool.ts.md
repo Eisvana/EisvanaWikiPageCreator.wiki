@@ -27,7 +27,7 @@ If cost element exists, its <code>value</code> property will be emptied and it w
 <dt><a href="#albumDescExternal">albumDescExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>Returns a string that describes the acquisition status of an album in external mode.</p></dd>
 <dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>string</code></dt>
-<dd><p>Generates a link for the multi-tool catalog album based on the pageData properties.</p></dd>
+<dd><p>Generates a link for the multi-tool album based on the pageData properties.</p></dd>
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>undefined</code></dt>
 <dd><p>Generates an array for use in a gallery. The function uses pageData's location property to determine whether to include
 the 'Minor Settlement', 'Sentinel Pillar', and 'Harmonic Camp' locations, or remove them from the array.</p></dd>
@@ -134,11 +134,11 @@ If cost element exists, its <code>value</code> property will be emptied and it w
 <a name="albumLinkGen"></a>
 
 ## albumLinkGen() ⇒ <code>string</code>
-<p>Generates a link for the multi-tool catalog album based on the pageData properties.</p>
+<p>Generates a link for the multi-tool album based on the pageData properties.</p>
 
 **Kind**: global function  
 **Returns**: <code>string</code> - <ul>
-<li>Link for the multi-tool catalog album.</li>
+<li>Link for the multi-tool album.</li>
 </ul>  
 <a name="generateGalleryArray"></a>
 

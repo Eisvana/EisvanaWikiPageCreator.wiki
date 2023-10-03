@@ -32,9 +32,9 @@
 <dt><a href="#albumOtherExternal">albumOtherExternal()</a> ⇒ <code>string</code></dt>
 <dd><p>Fills economy, race, and coords for the &quot;other&quot; parameter on starship album entries.</p></dd>
 <dt><a href="#albumLinkGen">albumLinkGen()</a> ⇒ <code>string</code></dt>
-<dd><p>Generates a link to a starship catalog based on the properties of the pageData object.</p></dd>
+<dd><p>Generates a link to a starship album based on the properties of the pageData object.</p></dd>
 <dt><a href="#getCatalog">getCatalog()</a> ⇒ <code>string</code></dt>
-<dd><p>Returns the appropriate catalog name based on the properties of the pageData object.</p></dd>
+<dd><p>Returns the appropriate album name based on the properties of the pageData object.</p></dd>
 <dt><a href="#generateGalleryArray">generateGalleryArray()</a> ⇒ <code>void</code></dt>
 <dd><p>Creates an array of gallery images based on the current page data.</p></dd>
 <dt><a href="#redirectPage">redirectPage()</a> ⇒ <code>boolean</code> | <code>string</code></dt>
@@ -143,17 +143,17 @@
 <a name="albumLinkGen"></a>
 
 ## albumLinkGen() ⇒ <code>string</code>
-<p>Generates a link to a starship catalog based on the properties of the pageData object.</p>
+<p>Generates a link to a starship album based on the properties of the pageData object.</p>
 
 **Kind**: global function  
-**Returns**: <code>string</code> - <p>The link to the appropriate starship catalog.</p>  
+**Returns**: <code>string</code> - <p>The link to the appropriate starship album.</p>  
 <a name="getCatalog"></a>
 
 ## getCatalog() ⇒ <code>string</code>
-<p>Returns the appropriate catalog name based on the properties of the pageData object.</p>
+<p>Returns the appropriate album name based on the properties of the pageData object.</p>
 
 **Kind**: global function  
-**Returns**: <code>string</code> - <p>The name of the corresponding starship catalog.</p>  
+**Returns**: <code>string</code> - <p>The name of the corresponding starship album.</p>  
 <a name="generateGalleryArray"></a>
 
 ## generateGalleryArray() ⇒ <code>void</code>
