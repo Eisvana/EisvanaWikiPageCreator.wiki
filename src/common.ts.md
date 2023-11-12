@@ -76,7 +76,7 @@ If no input IDs are specified, shows all input fields.</p></dd>
 <dd><p>Creates HTML5 datalists with the provided entries and appends them to the <body> tag.</p></dd>
 <dt><a href="#forceDatalist">forceDatalist(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Validates the option selected in a datalist element.</p></dd>
-<dt><a href="#checkDataIntegrity">checkDataIntegrity([element], [simple])</a> ⇒ <code>string</code> | <code>false</code></dt>
+<dt><a href="#checkDataIntegrity">checkDataIntegrity([element], [simple])</a> ⇒ <code>string</code></dt>
 <dd><p>Checks the integrity of the page data and returns an error message if there's an issue.</p></dd>
 <dt><a href="#removeNewlines">removeNewlines(text)</a> ⇒ <code>string</code></dt>
 <dd><p>Removes all newlines from a given string.</p></dd>
@@ -517,11 +517,11 @@ datalists({datalist1: ["entry1", "entry2"]});
 
 <a name="checkDataIntegrity"></a>
 
-## checkDataIntegrity([element], [simple]) ⇒ <code>string</code> \| <code>false</code>
+## checkDataIntegrity([element], [simple]) ⇒ <code>string</code>
 <p>Checks the integrity of the page data and returns an error message if there's an issue.</p>
 
 **Kind**: global function  
-**Returns**: <code>string</code> \| <code>false</code> - <p>A string with an error message if a data integrity issue was found, or false otherwise.</p>  
+**Returns**: <code>string</code> - <p>A string with an error message if a data integrity issue was found, or an empty string otherwise.</p>  
 
 | Param | Type | Default | Description |
 | --- | --- | --- | --- |
