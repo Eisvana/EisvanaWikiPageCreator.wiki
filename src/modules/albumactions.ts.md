@@ -73,8 +73,7 @@ Expects external 'albumLinkGen()' function which returns the PAGENAME of the alb
 </ul>  
 **Example**  
 ```js
-// Sample usage
-albumDiscoverer();
+// Sample usagealbumDiscoverer();
 ```
 <a name="albumName"></a>
 

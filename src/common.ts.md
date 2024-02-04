@@ -232,9 +232,7 @@ of values and corresponding text.</p>
 
 **Example**  
 ```js
-// returns "this [[is]] a test [[with some extra markup mixed in]]crazy[http://test-link.com]link[http://another-link.net]abc[[d]]efghijklmnopqrstuv^w_x[[yz[http://nested-link.com]"
-const inputString = "this [[is]] a {test} [[with] some {extra} {markup} {mixed [in}]}]crazy[http://test-link.com]link[http://another-link.net][a][b][c][[d]]e{f}g{hi}jkl[m]nop[qrs]t[u]v^w_x[[y]z{[http://nested-link.com]}";
-const outputString = sanitiseString(inputString);
+// returns "this [[is]] a test [[with some extra markup mixed in]]crazy[http://test-link.com]link[http://another-link.net]abc[[d]]efghijklmnopqrstuv^w_x[[yz[http://nested-link.com]"const inputString = "this [[is]] a {test} [[with] some {extra} {markup} {mixed [in}]}]crazy[http://test-link.com]link[http://another-link.net][a][b][c][[d]]e{f}g{hi}jkl[m]nop[qrs]t[u]v^w_x[[y]z{[http://nested-link.com]}";const outputString = sanitiseString(inputString);
 ```
 
 * [sanitiseString(input)](#sanitiseString) ⇒ <code>string</code>
@@ -389,8 +387,7 @@ If no input IDs are specified, shows all input fields.</p>
 
 **Example**  
 ```js
-// The following input would be considered invalid: "12.34, 56.78"
-validateCoords();
+// The following input would be considered invalid: "12.34, 56.78"validateCoords();
 ```
 <a name="hideInput"></a>
 
@@ -501,8 +498,7 @@ validateCoords();
 
 **Example**  
 ```js
-// Creates a datalist with ID datalist1 and two entries, "entry1" and "entry2"
-datalists({datalist1: ["entry1", "entry2"]});
+// Creates a datalist with ID datalist1 and two entries, "entry1" and "entry2"datalists({datalist1: ["entry1", "entry2"]});
 ```
 <a name="forceDatalist"></a>
 

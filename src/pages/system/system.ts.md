@@ -290,11 +290,7 @@ or a modified version of the name if it contains more than one word.</p>
 **Returns**: <code>Object</code> - <p>An object containing the structure and faction of the section.</p>  
 **Example**  
 ```js
-const section = spaceStationSection();
-// section = {
-//     structure: ['img', 'note', 'terminal'],
-//     faction: 'abandoned'
-// }
+const section = spaceStationSection();// section = {//     structure: ['img', 'note', 'terminal'],//     faction: 'abandoned'// }
 ```
 <a name="spaceStationSection..defaultDisplay"></a>
 
