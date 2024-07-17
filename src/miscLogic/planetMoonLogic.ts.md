@@ -1,9 +1,6 @@
 ## Functions
 
 <dl>
-<dt><a href="#plural">plural(number, [dest])</a> ⇒ <code>string</code></dt>
-<dd><p>Determines the appropriate verb to use based on the given number, and sends the output to the
-specified destination if provided.</p></dd>
 <dt><a href="#planetDescriptor">planetDescriptor(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Updates the descriptor text for a planet element.</p></dd>
 <dt><a href="#locationSentence">locationSentence()</a> ⇒ <code>string</code></dt>
@@ -25,20 +22,6 @@ The generated list is then displayed in the HTML elements for the resource list 
 <dt><a href="#changeTableEntry">changeTableEntry(element)</a> ⇒ <code>void</code></dt>
 <dd><p>Function that handles the change in table entries.</p></dd>
 </dl>
-
-<a name="plural"></a>
-
-## plural(number, [dest]) ⇒ <code>string</code>
-<p>Determines the appropriate verb to use based on the given number, and sends the output to the
-specified destination if provided.</p>
-
-**Kind**: global function  
-**Returns**: <code>string</code> - <p>Either &quot;is&quot; or &quot;are,&quot; depending if the number is singular or plural.</p>  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| number | <code>number</code> | <p>The number used to decide which verb to use.</p> |
-| [dest] | <code>string</code> | <p>An optional destination to send the output of the wikiCode() function to.</p> |
 
 <a name="planetDescriptor"></a>
 
