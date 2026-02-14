@@ -87,7 +87,8 @@ If pageData.gender2 is defined, the function sets the genders according to the c
 **Kind**: global function  
 **Example**  
 ```js
-// Example usage:specialNotes();
+// Example usage:
+specialNotes();
 ```
 <a name="specialNotesTextFunc"></a>
 
